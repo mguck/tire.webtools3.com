@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tire Size Comparison Calculator 2024 | Compare Two Sizes Side by Side</title>
+<meta name="description" content="Free tire size comparison tool. Compare diameter, width, circumference, sidewall height, and speedometer error between two tire sizes. Perfect for plus-sizing decisions.">
+<meta name="keywords" content="tire size, tire calculator, tire comparison, OEM tire size, tire rotation, tire wear, tire pressure, plus sizing, wheel fitment, tire specs">
+<meta name="author" content="TireFit Pro">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<link rel="canonical" href="https://tire.webtools3.com/compare.html">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#e94560">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tire Size Comparison Calculator | TireFit Pro">
+<meta property="og:description" content="Compare two tire sizes instantly. See diameter, width, circumference, and speedometer error. Free, no signup.">
+<meta property="og:url" content="https://tire.webtools3.com/compare.html">
+<meta property="og:site_name" content="TireFit Pro">
+<meta property="og:image" content="https://tire.webtools3.com/favicon.png">
+<meta property="og:image:width" content="256">
+<meta property="og:image:height" content="256">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tire Size Comparison Calculator | TireFit Pro">
+<meta name="twitter:description" content="Compare two tire sizes instantly. See diameter, width, circumference, and speedometer error. Free, no signup.">
+<meta name="twitter:image" content="https://tire.webtools3.com/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="dns-prefetch" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tire.webtools3.com/"}, {"@type": "ListItem", "position": 2, "name": "Tire Size Comparison", "item": "https://tire.webtools3.com/compare.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Tire Size Comparison Calculator", "description": "Compare two tire sizes side by side. See diameter, width, circumference, and speedometer error.", "url": "https://tire.webtools3.com/compare.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "image": "https://tire.webtools3.com/favicon.png"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a safe diameter difference when changing tire sizes?", "acceptedAnswer": {"@type": "Answer", "text": "For most vehicles, keep the overall diameter within ±3% of the factory size. Some manufacturers allow up to ±2%. On AWD and 4WD vehicles, even smaller differences between front and rear tires can cause drivetrain damage."}}, {"@type": "Question", "name": "Will a larger tire size improve my gas mileage?", "acceptedAnswer": {"@type": "Answer", "text": "Not necessarily. While larger diameter tires can slightly improve highway mileage by reducing engine RPM at cruising speed, they are also heavier and can increase rolling resistance. Wider tires generally reduce fuel economy due to increased friction."}}, {"@type": "Question", "name": "Can I mix tire brands and models?", "acceptedAnswer": {"@type": "Answer", "text": "You can mix brands, but all four tires should be the same size, speed rating, and ideally the same tread pattern. On AWD vehicles, all four tires should have very similar tread depth to avoid drivetrain strain."}}, {"@type": "Question", "name": "How does tire width affect handling?", "acceptedAnswer": {"@type": "Answer", "text": "Wider tires provide a larger contact patch with the road, improving grip and cornering performance. However, they can also increase hydroplaning risk in wet conditions, create more road noise, and reduce fuel efficiency."}}]}</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo" aria-label="TireFit Pro Home">
+      <span class="logo-icon" aria-hidden="true">🛞</span>
+      <span>TireFit Pro</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <ul class="nav-links"><li><a href="index.html" >Home</a></li><li><a href="lookup.html" >Size Lookup</a></li><li><a href="compare.html" class="active">Size Compare</a></li><li><a href="rotation.html" >Rotation</a></li><li><a href="wear.html" >Wear Calculator</a></li><li><a href="pressure.html" >Pressure</a></li></ul>
+    </nav>
+    <button class="mobile-menu-btn" aria-label="Toggle menu" onclick="document.querySelector('.nav-links').classList.toggle('show')">☰</button>
+  </div>
+</header>
+<style>.nav-links.show { display:flex; flex-direction:column; position:absolute; top:64px; left:0; right:0; background:var(--primary); padding:10px 20px; z-index:999; }</style>
+
+<section class="hero" style="padding:40px 20px;">
+  <h1>Tire Size Comparison Calculator</h1>
+  <p>Compare two tire sizes to see diameter, width, circumference, and speedometer differences. Perfect for plus-sizing decisions and upgrade planning.</p>
+</section>
+
+<main class="container">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="index.html">Home</a> <span aria-hidden="true">›</span> <span>Tire Size Comparison</span>
+  </nav>
+
+  <div class="card">
+    <div class="card-title">⚖️ Compare Tire Sizes</div>
+    <div class="card-subtitle">Enter two tire sizes to compare (e.g., 225/45R17 vs 235/40R18)</div>
+    <div class="form-row">
+      <div class="form-group">
+        <label for="size1">Tire Size 1 (Stock / Current)</label>
+        <input type="text" id="size1" placeholder="e.g. 225/45R17" value="225/45R17" aria-describedby="size1-help">
+        <small id="size1-help">Format: Width/AspectRatioRim (e.g. 225/45R17)</small>
+      </div>
+      <div class="form-group">
+        <label for="size2">Tire Size 2 (New / Alternative)</label>
+        <input type="text" id="size2" placeholder="e.g. 235/40R18" value="235/40R18" aria-describedby="size2-help">
+        <small id="size2-help">Enter the size you want to compare against</small>
+      </div>
+    </div>
+    <button class="btn btn-primary" style="margin-top:10px;" onclick="compareSizes()">Compare Sizes</button>
+  </div>
+
+  <div id="compareResult" style="display:none;" aria-live="polite"></div>
+
+  <section class="article-section">
+    <h2>How Tire Size Comparison Works</h2>
+    <p>When considering a tire size change, the most critical factor is the <strong>overall tire diameter</strong>. Even small changes in diameter can affect your speedometer accuracy, gear ratios, ground clearance, and whether the tire will rub against suspension components or fenders.</p>
+    <p>Our comparison calculator breaks down every dimension so you can make an informed decision before buying. All calculations use industry-standard formulas matching <a href="https://www.tiresize.com" target="_blank" rel="noopener nofollow">TireSize.com</a> and major tire retailers.</p>
+
+    <h3>Key Measurements Explained</h3>
+    <ul>
+      <li><strong>Overall Diameter:</strong> The total height of the tire. Changes affect speedometer accuracy and ground clearance. Keep within ±3% of stock.</li>
+      <li><strong>Sidewall Height:</strong> The distance from the rim to the tread. Lower aspect ratios = stiffer ride, better handling. Higher = softer ride, more protection.</li>
+      <li><strong>Circumference:</strong> The distance around the tire. Directly affects speedometer, odometer, and ABS calibration.</li>
+      <li><strong>Revolutions per Mile:</strong> How many times the tire rotates per mile. Used by your vehicle's computer to calculate speed and distance.</li>
+      <li><strong>Speedometer Error:</strong> How much faster or slower your speedometer will read at 60 mph with the new size.</li>
+    </ul>
+
+    <h3>Plus Sizing: What You Need to Know</h3>
+    <p>Plus sizing is popular for improving a vehicle's appearance and handling. Here's how it works:</p>
+    <ul>
+      <li><strong>Plus 0:</strong> Same wheel size, wider tire or different aspect ratio. Minimal impact.</li>
+      <li><strong>Plus 1:</strong> Wheel diameter increases by 1 inch, aspect ratio decreases to maintain similar overall diameter. Improves cornering response.</li>
+      <li><strong>Plus 2:</strong> Wheel diameter increases by 2 inches. Very sporty look, but ride quality may suffer due to thinner sidewalls.</li>
+    </ul>
+    <p>Important: When plus-sizing, the overall diameter should stay within <strong>±3%</strong> of the original size. Beyond that, you may experience rubbing, speedometer errors, and drivetrain stress (especially on AWD vehicles). Use our <a href="compare.html">comparison tool</a> to verify before buying.</p>
+
+    <h3>Frequently Asked Questions</h3>
+    <div class="faq-item">
+      <div class="faq-question">What is a safe diameter difference when changing tire sizes?</div>
+      <div class="faq-answer">For most vehicles, keep the overall diameter within ±3% of the factory size. Some manufacturers allow up to ±2%. On AWD and 4WD vehicles, even smaller differences between front and rear tires can cause drivetrain damage.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Will a larger tire size improve my gas mileage?</div>
+      <div class="faq-answer">Not necessarily. While larger diameter tires can slightly improve highway mileage by reducing engine RPM at cruising speed, they are also heavier and can increase rolling resistance. Wider tires generally reduce fuel economy due to increased friction.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Can I mix tire brands and models?</div>
+      <div class="faq-answer">You can mix brands, but all four tires should be the same size, speed rating, and ideally the same tread pattern. On AWD vehicles, all four tires should have very similar tread depth to avoid drivetrain strain.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">How does tire width affect handling?</div>
+      <div class="faq-answer">Wider tires provide a larger contact patch with the road, improving grip and cornering performance. However, they can also increase hydroplaning risk in wet conditions, create more road noise, and reduce fuel efficiency.</div>
+    </div>
+  </section>
+
+  
+<div class="affiliate-box" style="display:none">
+  <h4>🛒 Ready to Buy New Tires?</h4>
+  <p>Find the best deals on tires from trusted retailers. Free shipping and installation available at select locations.</p>
+  <div class="affiliate-links">
+    <a href="https://www.tirerack.com/content/tirerack/desktop/en/tires.html" target="_blank" rel="noopener nofollow sponsored">Shop Tire Rack</a>
+    <a href="https://www.discounttire.com" target="_blank" rel="noopener nofollow sponsored">Shop Discount Tire</a>
+    <a href="https://www.prioritytire.com" target="_blank" rel="noopener nofollow sponsored">Shop Priority Tire</a>
+  </div>
+</div>
+
+<div class="disclaimer">
+  <strong>Disclaimer:</strong> All tire size data, calculations, and recommendations provided by TireFit Pro are for informational purposes only. 
+  Always verify tire fitment with your vehicle's owner manual, door jamb sticker, or a certified tire professional before purchase or installation. 
+  Incorrect tire sizing can affect vehicle safety, handling, and warranty coverage.
+</div>
+
+</main>
+
+<script>
+function parseTire(sizeStr) {
+  const clean = sizeStr.trim().toUpperCase();
+  const match = clean.match(/^(\d+)\/(\d+)R(\d+)(?:\s+(\d+)([A-Z]))?$/);
+  if (!match) return null;
+  const width = parseInt(match[1]);
+  const aspect = parseInt(match[2]);
+  const rim = parseInt(match[3]);
+  const sidewallMm = width * aspect / 100;
+  const sidewallIn = sidewallMm / 25.4;
+  const diameter = rim + 2 * sidewallIn;
+  const circumference = Math.PI * diameter;
+  const revsPerMile = 63360 / circumference;
+  const widthIn = width / 25.4;
+  return { width, aspect, rim, sidewallMm, sidewallIn, diameter, circumference, revsPerMile, widthIn, raw: clean };
+}
+
+function compareSizes() {
+  const s1 = parseTire(document.getElementById('size1').value);
+  const s2 = parseTire(document.getElementById('size2').value);
+  const resultDiv = document.getElementById('compareResult');
+
+  if (!s1 || !s2) {
+    resultDiv.innerHTML = '<div class="card" style="border-left:4px solid var(--danger);"><h3>⚠️ Invalid Format</h3><p>Please enter tire sizes in the format: <strong>Width/AspectRatioRim</strong> (e.g., 225/45R17)</p></div>';
+    resultDiv.style.display = 'block';
+    return;
+  }
+
+  const diffPct = ((s2.diameter - s1.diameter) / s1.diameter * 100).toFixed(2);
+  const speedoAt60 = (60 * s2.diameter / s1.diameter).toFixed(1);
+  const speedoDiff = (speedoAt60 - 60).toFixed(1);
+
+  let html = '<div class="card fade-in">';
+  html += '<div class="card-title">📊 Comparison Results</div>';
+
+  html += '<div class="tire-visual">';
+  html += `<div class="tire-circle primary">${s1.raw}</div>`;
+  html += '<div style="font-size:1.5rem;color:var(--text-light);">vs</div>';
+  html += `<div class="tire-circle secondary">${s2.raw}</div>`;
+  html += '</div>';
+
+  if (Math.abs(parseFloat(diffPct)) > 3) {
+    html += `<div style="background:#fff3cd;border:1px solid #ffe082;border-radius:8px;padding:16px;margin-bottom:20px;color:#856404;">`;
+    html += `<strong>⚠️ Caution:</strong> The diameter difference is ${diffPct}%, which exceeds the recommended ±3% limit. This may cause speedometer errors, rubbing, or drivetrain issues.`;
+    html += `</div>`;
+  } else {
+    html += `<div style="background:#d4edda;border:1px solid #c3e6cb;border-radius:8px;padding:16px;margin-bottom:20px;color:#155724;">`;
+    html += `<strong>✅ Safe Range:</strong> The diameter difference is ${diffPct}%, within the recommended ±3% limit.`;
+    html += `</div>`;
+  }
+
+  html += '<div class="table-scroll"><table class="compare-table">';
+  html += '<thead><tr><th>Measurement</th><th>Size 1 (Stock)</th><th>Size 2 (New)</th><th>Difference</th></tr></thead><tbody>';
+
+  function row(label, v1, v2, unit, decimals) {
+    decimals = decimals || 2;
+    const diff = (v2 - v1).toFixed(decimals);
+    const pct = ((v2 - v1) / v1 * 100).toFixed(1);
+    const cls = diff > 0 ? 'diff-positive' : (diff < 0 ? 'diff-negative' : '');
+    return `<tr><td>${label}</td><td>${v1.toFixed(decimals)} ${unit}</td><td>${v2.toFixed(decimals)} ${unit}</td><td class="${cls}">${diff > 0 ? '+' : ''}${diff} ${unit} (${pct}%)</td></tr>`;
+  }
+
+  html += row('Overall Diameter', s1.diameter, s2.diameter, '"');
+  html += row('Section Width', s1.widthIn, s2.widthIn, '"');
+  html += row('Sidewall Height', s1.sidewallIn, s2.sidewallIn, '"');
+  html += row('Circumference', s1.circumference, s2.circumference, '"');
+  html += row('Revs per Mile', s1.revsPerMile, s2.revsPerMile, '', 0);
+  html += `<tr><td>Speedometer @ 60mph</td><td>60.0 mph</td><td>${speedoAt60} mph</td><td class="${speedoDiff > 0 ? 'diff-positive' : 'diff-negative'}">${speedoDiff > 0 ? '+' : ''}${speedoDiff} mph</td></tr>`;
+  html += '</tbody></table></div>';
+
+  html += '</div>';
+  resultDiv.innerHTML = html;
+  resultDiv.style.display = 'block';
+  resultDiv.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+window.addEventListener('load', compareSizes);
+</script>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-col">
+      <h4>TireFit Pro</h4>
+      <p style="color:rgba(255,255,255,0.6);font-size:0.9rem;line-height:1.6;">Free online tire tools to help you find the right tire size, compare dimensions, plan rotations, and estimate tire life. No signup required.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Tools</h4>
+      <a href="lookup.html">Tire Size Lookup by Vehicle</a>
+      <a href="compare.html">Tire Size Comparison</a>
+      <a href="rotation.html">Tire Rotation Patterns</a>
+      <a href="wear.html">Tire Wear Calculator</a>
+      <a href="pressure.html">Tire Pressure Calculator</a>
+    </div>
+    <div class="footer-col">
+      <h4>Resources</h4>
+      <a href="https://www.tirerack.com" target="_blank" rel="noopener nofollow sponsored">Tire Rack</a>
+      <a href="https://www.discounttire.com" target="_blank" rel="noopener nofollow sponsored">Discount Tire</a>
+      <a href="https://www.prioritytire.com" target="_blank" rel="noopener nofollow sponsored">Priority Tire</a>
+    </div>
+    <div class="footer-col">
+      <h4>Legal</h4>
+      <a href="#" onclick="alert('Privacy Policy page coming soon'); return false;">Privacy Policy</a>
+      <a href="#" onclick="alert('Terms of Use page coming soon'); return false;">Terms of Use</a>
+      <a href="#" onclick="alert('Affiliate Disclosure page coming soon'); return false;">Affiliate Disclosure</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2024 TireFit Pro (tire.webtools3.com). All calculations are estimates for reference only. Always consult your vehicle manual and a certified tire professional.</p>
+  </div>
+</footer>
+
+<script>
+// Mobile menu: click outside to close
+document.addEventListener('click', function(e) {
+  const nav = document.querySelector('.nav-links');
+  const btn = document.querySelector('.mobile-menu-btn');
+  if (nav && nav.classList.contains('show') && !nav.contains(e.target) && !btn.contains(e.target)) {
+    nav.classList.remove('show');
+    document.body.classList.remove('menu-open');
+  }
+});
+document.querySelector('.mobile-menu-btn').addEventListener('click', function() {
+  document.body.classList.toggle('menu-open');
+});
+</script>
+
+</body>
+</html>

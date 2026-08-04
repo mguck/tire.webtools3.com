@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tire.webtools3.com/sitemap.xml
