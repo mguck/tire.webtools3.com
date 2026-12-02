@@ -1,32 +1,23 @@
 User-agent: *
 Allow: /
 
-# AI search and answer engines are welcome — they send real visitors.
-User-agent: GPTBot
-Allow: /
-
+# Answer engines that send real visitors. These are listed explicitly because
+# Cloudflare's managed robots block does not touch them.
 User-agent: OAI-SearchBot
 Allow: /
 
 User-agent: ChatGPT-User
 Allow: /
 
-User-agent: ClaudeBot
-Allow: /
-
 User-agent: PerplexityBot
-Allow: /
-
-User-agent: Google-Extended
-Allow: /
-
-User-agent: Applebot-Extended
 Allow: /
 
 User-agent: Bingbot
 Allow: /
 
-User-agent: Baiduspider
-Allow: /
+# Model-training crawlers (GPTBot, ClaudeBot, Google-Extended, Applebot-Extended,
+# CCBot, Bytespider, Baiduspider and others) are disallowed by Cloudflare's managed
+# block, which is merged into this file at the edge and cannot be overridden here.
+# Anything written for those agents below would be ignored, so it is left out.
 
 Sitemap: https://tire.webtools3.com/sitemap.xml
