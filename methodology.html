@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Method &amp; Sources — How TireFit Pro Calculates Tire Sizes</title>
+<meta name="description" content="The formulas behind every figure on this site, the sources behind the fitment database, and which model years have been cross-checked.">
+<meta name="author" content="TireFit Pro">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<link rel="canonical" href="https://tire.webtools3.com/methodology">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#e94560">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Method &amp; Sources — How TireFit Pro Calculates Tire Sizes">
+<meta property="og:description" content="The formulas behind every figure on this site, the sources behind the fitment database, and which model years have been cross-checked.">
+<meta property="og:url" content="https://tire.webtools3.com/methodology">
+<meta property="og:site_name" content="TireFit Pro">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="/css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Method and sources", "url": "https://tire.webtools3.com/methodology"}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a href="/index.html" class="logo" aria-label="TireFit Pro Home">
+      <span class="logo-icon" aria-hidden="true">🛞</span>
+      <span>TireFit Pro</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <ul class="nav-links">
+        <li><a href="/index.html">Home</a></li>
+        <li><a href="index.html" class="active">Tire Sizes</a></li>
+        <li><a href="/lookup.html">Size Lookup</a></li>
+        <li><a href="/compare.html">Compare</a></li>
+        <li><a href="/wear.html">Wear</a></li>
+        <li><a href="/pressure.html">Pressure</a></li>
+      </ul>
+    </nav>
+    <button class="mobile-menu-btn" aria-label="Toggle menu" onclick="document.querySelector('.nav-links').classList.toggle('show')">☰</button>
+  </div>
+</header>
+<style>.nav-links.show { display:flex; flex-direction:column; position:absolute; top:64px; left:0; right:0; background:var(--primary); padding:10px 20px; z-index:999; }</style>
+
+<section class="hero" style="padding:40px 20px;">
+  <h1>How We Calculate and Source Tire Sizes</h1>
+  <p>Every formula used on this site, where the fitment data comes from, and what has and has not been checked.</p>
+</section>
+<main class="container">
+  <section class="article-section">
+    <h2>The arithmetic</h2>
+    <p>Nothing on this site is measured. All dimensional figures are derived from the three numbers moulded into the
+    sidewall, using the same formulas any tire engineer would use:</p>
+    <div class="table-scroll">
+      <table class="compare-table">
+        <thead><tr><th>Figure</th><th>Formula</th></tr></thead>
+        <tbody>
+          <tr><td>Sidewall height</td><td>section width &times; aspect ratio &divide; 100</td></tr>
+          <tr><td>Overall diameter</td><td>wheel diameter + 2 &times; sidewall height &divide; 25.4</td></tr>
+          <tr><td>Circumference</td><td>&pi; &times; overall diameter</td></tr>
+          <tr><td>Revolutions per mile</td><td>63,360 &divide; circumference in inches</td></tr>
+          <tr><td>Speedometer error</td><td>indicated speed &times; new diameter &divide; original diameter</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>These are <em>nominal</em> figures. A real 235/60R18 from one brand can sit 5&ndash;8 mm off the calculated
+    diameter because the aspect ratio is a nominal percentage and tread depth varies. That is why the site quotes
+    diameter to two decimals but never presents it as a measurement.</p>
+  </section>
+  <section class="article-section">
+    <h2>Plus sizing</h2>
+    <p>Upgrade sizes are generated, not curated. For a given original size the site searches for the closest fitment one
+    and two inches larger in wheel diameter that keeps the overall diameter within 1.5% of stock, and it will not
+    recommend a narrower tire on the same wheel. That 1.5% ceiling is deliberately tighter than the &plusmn;3% usually
+    quoted, because a set of four tires at 3% starts to show up in speedometer readings and, on AWD cars, in
+    differential wear.</p>
+  </section>
+  <section class="article-section">
+    <h2>Where the fitment data comes from</h2>
+    <p>Original-equipment sizes are compiled from two kinds of source: manufacturer specification documents and current
+    tire-retailer fitment catalogues, which are themselves built from manufacturer data. Model years 2024&ndash;2027 are
+    cross-checked against a second, independent catalogue before publication; a size has to appear in both before it is
+    listed.</p>
+    <p><strong>Model years 2018&ndash;2023 are a different matter.</strong> Those entries come from published
+    specifications and have not been individually re-verified against a second source. They are, in our experience,
+    mostly right &mdash; but &ldquo;mostly&rdquo; is the honest word, and a wrong size on a ten-year-old car costs
+    somebody a return shipment. If you are shopping for an older model year, treat the table as a shortlist and confirm
+    against your own placard.</p>
+  </section>
+  <section class="article-section">
+    <h2>What is not in the database</h2>
+    <p>Load index and speed rating are shown where the source data included them, which is the case for most recent
+    model years but not all. Where the field is blank, the size is still correct but you should read the rating off your
+    existing tire's sidewall before ordering. Offset, bolt pattern and centre bore are outside the scope of this
+    site.</p>
+  </section>
+  <section class="article-section">
+    <h2>Corrections</h2>
+    <p>If an entry is wrong, the fastest fix is an email naming the model year, the trim, the size we list and the size
+    on your placard. Send it to <strong>corrections@webtools3.com</strong>. Fitment reports are read before anything
+    else in the inbox.</p>
+    <p>This page was last reviewed on 3 December 2026.</p>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-col">
+      <h4>TireFit Pro</h4>
+      <p style="color:rgba(255,255,255,0.6);font-size:0.9rem;line-height:1.6;">Free online tire tools to help you find the right tire size, compare dimensions, plan rotations, and estimate tire life. No signup required.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Tools</h4>
+      <a href="/lookup.html">Tire Size Lookup by Vehicle</a>
+      <a href="/compare.html">Tire Size Comparison</a>
+      <a href="/rotation.html">Tire Rotation Patterns</a>
+      <a href="/wear.html">Tire Wear Calculator</a>
+      <a href="/pressure.html">Tire Pressure Calculator</a>
+    </div>
+    <div class="footer-col">
+      <h4>Tire Sizes</h4>
+      <a href="/tire-size/index.html">All Tire Sizes</a>
+      <a href="/tire-size/honda.html">Honda</a>
+      <a href="/tire-size/toyota.html">Toyota</a>
+      <a href="/tire-size/mazda.html">Mazda</a>
+      <a href="/tire-size/ford.html">Ford</a>
+      <a href="/tire-size/bmw.html">BMW</a>
+    </div>
+    <div class="footer-col">
+      <h4>About</h4>
+      <a href="/about.html">About TireFit Pro</a>
+      <a href="/methodology.html">How We Calculate Sizes</a>
+      <a href="/privacy.html">Privacy Policy</a>
+      <a href="/terms.html">Terms of Use</a>
+      <a href="/affiliate.html">Affiliate Disclosure</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 TireFit Pro (tire.webtools3.com). All calculations are estimates for reference only. Always verify fitment with your vehicle's door jamb sticker and a certified tire professional.</p>
+  </div>
+</footer>
+<script>
+document.addEventListener('click', function(e) {
+  const nav = document.querySelector('.nav-links');
+  const btn = document.querySelector('.mobile-menu-btn');
+  if (nav && nav.classList.contains('show') && !nav.contains(e.target) && !btn.contains(e.target)) {
+    nav.classList.remove('show');
+  }
+});
+</script>
+</body>
+</html>
