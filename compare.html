@@ -205,7 +205,8 @@ function compareSizes(shouldScroll) {
     const diff = (v2 - v1).toFixed(decimals);
     const pct = ((v2 - v1) / v1 * 100).toFixed(1);
     const cls = diff > 0 ? 'diff-positive' : (diff < 0 ? 'diff-negative' : '');
-    return `<tr><td>${label}</td><td>${v1.toFixed(decimals)} ${unit}</td><td>${v2.toFixed(decimals)} ${unit}</td><td class="${cls}">${diff > 0 ? '+' : ''}${diff} ${unit} (${pct}%)</td></tr>`;
+    const u = unit === '"' ? '"' : (unit ? ' ' + unit : '');
+    return `<tr><td>${label}</td><td>${v1.toFixed(decimals)}${u}</td><td>${v2.toFixed(decimals)}${u}</td><td class="${cls}">${diff > 0 ? '+' : ''}${diff}${u} (${pct}%)</td></tr>`;
   }
 
   html += row('Overall Diameter', s1.diameter, s2.diameter, '"');
