@@ -3913,12 +3913,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://tire.webtools3.com/tire-size/245-65r17</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://tire.webtools3.com/tire-size/245-70r17</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
@@ -4124,12 +4118,6 @@
   </url>
   <url>
     <loc>https://tire.webtools3.com/tire-size/225-40r19</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://tire.webtools3.com/tire-size/225-50r19</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
