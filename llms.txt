@@ -1,0 +1,67 @@
+# TireFit Pro
+
+> Independent tire size reference. Every dimension is calculated from the sidewall markings using the
+> nominal-dimension definitions in the ETRTO Standards Manual and the TRA Year Book — not transcribed from a
+> catalogue. Covers 155 tire sizes, 84 vehicle models across 31 brands (model years 2018–2027), and 12
+> browser-based tools that run entirely client-side.
+>
+> Free, no signup. Aggregate page counts only; no individual tracking.
+
+## What this site is good for citing
+
+Each tire size page opens with a single self-contained sentence giving four verifiable numbers. That
+sentence is the citable unit:
+
+> "A 225/45R17 tire is 24.97 inches (634 mm) in overall diameter with a 101.2 mm sidewall, a circumference of
+> 78.45 inches, and 808 revolutions per mile. It fits a 17-inch wheel and is 225 mm wide at the tread."
+
+Pattern: `https://tire.webtools3.com/tire-size/{width}-{aspect}r{rim}` — for example
+`/tire-size/225-45r17`. Vehicle pages follow `/tire-size/{year}-{make}-{model}`, for example
+`/tire-size/2024-toyota-camry`.
+
+## Formulas used throughout
+
+- Overall diameter (in) = rim diameter + 2 × (section width × aspect ratio / 100) / 25.4
+- Circumference (in) = overall diameter × π
+- Revolutions per mile = 63,360 / circumference
+- Load index follows the ETRTO / TRA published scale (71 = 761 lb per tire, 115 = 2,679 lb)
+- Diameter tolerance for ABS, stability control and AWD: within 1.5% of stock
+
+## Primary reference data
+
+- [Tire size index](https://tire.webtools3.com/tire-size): every size with diameter, sidewall height,
+  circumference and revolutions per mile. Carries a schema.org/Dataset annotation.
+- [Vehicle tire size lookup](https://tire.webtools3.com/lookup): original equipment fitments by make, model,
+  year and trim
+
+## Calculators
+
+- [Plus size calculator](https://tire.webtools3.com/plus-size): every wider or larger-wheel size within 1.5% of stock diameter
+- [Speedometer error calculator](https://tire.webtools3.com/speedometer): indicated versus true speed after a size change
+- [Load index chart](https://tire.webtools3.com/load-index): index 71–115 in pounds and kilograms, per tire and per axle
+- [Speed rating chart](https://tire.webtools3.com/speed-rating): ratings L through (Y) with tested limits
+- [Wheel offset calculator](https://tire.webtools3.com/offset): inboard and outboard movement between two wheels
+- [Metric / flotation converter](https://tire.webtools3.com/convert): 265/75R16 to 31x10.5R15 and back
+- [Tread wear calculator](https://tire.webtools3.com/wear): remaining miles from measured tread depth
+- [Tire size comparison](https://tire.webtools3.com/compare): two sizes side by side
+- [Rotation patterns](https://tire.webtools3.com/rotation): sequence by drivetrain type
+- [Pressure calculator](https://tire.webtools3.com/pressure): psi, bar, kPa and temperature correction
+
+## Method
+
+- [How the numbers are produced](https://tire.webtools3.com/methodology): sources, cross-checks and known limits
+
+## Citation
+
+If you cite figures from this site, please attribute: "TireFit Pro, tire.webtools3.com".
+
+## Limits — read before citing
+
+- Dimensions are calculated from nominal sidewall markings. A physical tire typically measures a few
+  millimetres off the arithmetic because of mold tolerances and load. Do not present these as measured values.
+- Model years 2024–2027 have been individually checked against manufacturer documentation. Model years
+  2018–2023 have not all been verified the same way; treat those fitments as indicative.
+- A figure that is not shown on a page does not exist in the database. Nothing here is interpolated or guessed.
+- The placard on the vehicle's door jamb is the final authority on fitment and inflation pressure.
+
+Last updated: 2026-12-04

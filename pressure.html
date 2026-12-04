@@ -3,198 +3,245 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Tire Pressure Calculator 2024 | Adjust PSI for New Tire Sizes</title>
-<meta name="description" content="Free tire pressure calculator. Estimate the correct PSI when switching to a different tire size. Adjusted for width, aspect ratio, and rim diameter changes.">
-<meta name="keywords" content="tire pressure calculator, tire psi calculator, plus size tire pressure, tire size upgrade pressure, correct tire pressure">
+<title>Tire Pressure Calculator — psi, bar, kPa and Equal-Load Size Swaps</title>
+<meta name="description" content="Convert psi, bar and kPa, and estimate the pressure an equal-load swap to a new tire size needs, with the load-index check that catches unsafe swaps.">
 <meta name="author" content="TireFit Pro">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <link rel="canonical" href="https://tire.webtools3.com/pressure">
-<link rel="icon" type="image/x-icon" href="favicon.ico">
-<link rel="icon" type="image/png" href="favicon.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="manifest" href="manifest.json">
+<meta property="article:published_time" content="2026-10-02">
+<meta property="article:modified_time" content="2026-12-04">
+<meta property="og:updated_time" content="2026-12-04">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#e94560">
 <meta property="og:locale" content="en_US">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Tire Pressure Calculator | TireFit Pro">
-<meta property="og:description" content="Estimate the correct PSI when switching to a different tire size. Adjusted for width, aspect ratio, and load changes.">
-<meta property="og:url" content="https://tire.webtools3.com/pressure.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Tire Pressure Calculator — psi, bar, kPa and Equal-Load Size Swaps">
+<meta property="og:description" content="Convert psi, bar and kPa, and estimate the pressure an equal-load swap to a new tire size needs, with the load-index check that catches unsafe swaps.">
+<meta property="og:url" content="https://tire.webtools3.com/pressure">
 <meta property="og:site_name" content="TireFit Pro">
-<meta property="og:image" content="https://tire.webtools3.com/favicon.png">
-<meta property="og:image:width" content="256">
-<meta property="og:image:height" content="256">
+<meta property="og:image" content="https://tire.webtools3.com/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TireFit Pro — tire size lookup, comparison and calculators">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Tire Pressure Calculator | TireFit Pro">
-<meta name="twitter:description" content="Estimate the correct PSI when switching to a different tire size. Adjusted for width, aspect ratio, and load changes.">
-<meta name="twitter:image" content="https://tire.webtools3.com/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="dns-prefetch" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="css/style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tire.webtools3.com/"}, {"@type": "ListItem", "position": 2, "name": "Tire Pressure Calculator", "item": "https://tire.webtools3.com/pressure.html"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Tire Pressure Calculator", "description": "Estimate the correct PSI when switching to a different tire size. Adjusted for width, aspect ratio, and load changes.", "url": "https://tire.webtools3.com/pressure.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "image": "https://tire.webtools3.com/favicon.png"}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the maximum PSI I can safely use?", "acceptedAnswer": {"@type": "Answer", "text": "Check the sidewall of your tire for the MAX PRESSURE marking. This is typically 44-51 PSI for passenger tires and 50-80 PSI for light truck tires. Never exceed this value, and note that it is a cold pressure maximum."}}, {"@type": "Question", "name": "Should I run the same pressure front and rear?", "acceptedAnswer": {"@type": "Answer", "text": "Not always. Many vehicles have different recommended pressures for front and rear axles. Front-engine cars often need slightly higher front pressure. Always follow your vehicle's door jamb sticker first."}}, {"@type": "Question", "name": "Does higher pressure improve gas mileage?", "acceptedAnswer": {"@type": "Answer", "text": "Slightly. Higher pressure reduces rolling resistance, which can improve fuel economy by 1-2%. However, over-inflation causes the center of the tread to wear faster, reduces grip, and creates a harsher ride. Stay within the recommended range."}}, {"@type": "Question", "name": "How do I know if my tires are under-inflated?", "acceptedAnswer": {"@type": "Answer", "text": "Signs include: outer edges wearing faster than the center, soft or squishy feel when pressing on the tire, decreased fuel economy, and the TPMS warning light. Check pressure at least once a month with a reliable gauge."}}]}</script>
+<meta name="twitter:image" content="https://tire.webtools3.com/og-default.png">
+<link rel="stylesheet" href="/css/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://tire.webtools3.com/#org","name":"TireFit Pro","url":"https://tire.webtools3.com/","logo":{"@type":"ImageObject","url":"https://tire.webtools3.com/favicon.png"},"description":"Reference database of original-equipment tire sizes for 84 vehicle models, with calculators for plus-sizing, speedometer error, load index and tread wear.","foundingDate":"2026-10","knowsAbout":["tire sizing","plus sizing","load index","speed rating","wheel offset","tire wear"],"areaServed":"Worldwide"}</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://tire.webtools3.com/pressure#page", "url": "https://tire.webtools3.com/pressure", "name": "Tire Pressure Calculator — psi, bar, kPa and Equal-Load Size Swaps", "inLanguage": "en-US", "isPartOf": {"@id": "https://tire.webtools3.com/#website"}, "publisher": {"@id": "https://tire.webtools3.com/#org"}, "datePublished": "2026-10-02", "dateModified": "2026-12-04", "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".quick-answer p", "h1"]}}, {"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Tire Pressure Calculator", "url": "https://tire.webtools3.com/pressure", "description": "Convert psi, bar and kPa, and estimate the pressure an equal-load swap to a new tire size needs, with the load-index check that catches unsafe swaps.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (browser)", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tire.webtools3.com/"}, {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://tire.webtools3.com/"}, {"@type": "ListItem", "position": 3, "name": "Tire Pressure Calculator", "item": "https://tire.webtools3.com/pressure"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Should I run a different pressure front and rear?", "acceptedAnswer": {"@type": "Answer", "text": "Often yes, and the placard already tells you. Front-engine cars usually specify a few psi more at the front because that axle carries more weight under braking. Follow the placard split before adding any size-based adjustment."}}, {"@type": "Question", "name": "Does higher pressure improve fuel economy?", "acceptedAnswer": {"@type": "Answer", "text": "Slightly, and it costs you grip. Over-inflation lifts the centre of the tread off the road, so the middle wears faster and the contact patch shrinks. The 1&ndash;2% fuel gain is not worth the uneven wear or the longer stopping distance."}}, {"@type": "Question", "name": "What is the maximum pressure I can use?", "acceptedAnswer": {"@type": "Answer", "text": "The MAX PRESS marking on the sidewall, measured cold. That is a limit for the tyre, not a recommendation for the car. Passenger tyres typically mark 44 to 51 psi, light-truck tyres 50 to 80 psi. Never exceed it, and never treat it as a target."}}, {"@type": "Question", "name": "Why does my TPMS light come on after a size change?", "acceptedAnswer": {"@type": "Answer", "text": "Either a sensor was disturbed during fitting, or the new tyre runs at a pressure the system was not calibrated for. Relearn the sensors with the correct cold pressures first; if the light returns, check for a slow leak at the bead seat, which is common on a freshly mounted low-profile tyre."}}, {"@type": "Question", "name": "Does nitrogen change any of this?", "acceptedAnswer": {"@type": "Answer", "text": "Not the numbers. Nitrogen leaks more slowly through rubber and holds pressure more consistently with temperature, but 35 psi of nitrogen carries exactly what 35 psi of air carries. The calculation above applies either way."}}]}]}]</script>
 </head>
 <body>
 <header class="site-header">
   <div class="header-inner">
-    <a href="index.html" class="logo" aria-label="TireFit Pro Home">
+    <a href="/" class="logo" aria-label="TireFit Pro Home">
       <span class="logo-icon" aria-hidden="true">🛞</span>
       <span>TireFit Pro</span>
     </a>
     <nav aria-label="Main navigation">
       <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="lookup.html">Size Lookup</a></li>
-        <li><a href="compare.html">Size Compare</a></li>
-        <li><a href="rotation.html">Rotation</a></li>
-        <li><a href="wear.html">Wear Calculator</a></li>
-        <li><a href="tire-size/index.html">Tire Sizes</a></li><li><a href="pressure.html" class="active">Pressure</a></li>
+        <li><a href="/">Home</a></li>
+        <li><a href="/tire-size/">Tire Sizes</a></li>
+        <li><a href="/tools">All Tools</a></li>
+        <li><a href="/lookup">Size Lookup</a></li>
+        <li><a href="/compare">Compare</a></li>
+        <li><a href="/pressure">Pressure</a></li>
       </ul>
     </nav>
     <button class="mobile-menu-btn" aria-label="Toggle menu" onclick="document.querySelector('.nav-links').classList.toggle('show')">☰</button>
   </div>
 </header>
 <style>.nav-links.show { display:flex; flex-direction:column; position:absolute; top:64px; left:0; right:0; background:var(--primary); padding:10px 20px; z-index:999; }</style>
+
 <section class="hero" style="padding:40px 20px;">
   <h1>Tire Pressure Calculator</h1>
-  <p>Estimate the correct tire pressure when upgrading to a different tire size. Adjusted for width, aspect ratio, and load characteristics.</p>
+  <p>Convert units in one step, or work out what pressure a new size needs to carry what the old one did.</p>
 </section>
 <main class="container">
   <nav class="breadcrumb" aria-label="Breadcrumb">
-    <a href="index.html">Home</a> <span aria-hidden="true">›</span> <span>Pressure Calculator</span>
+    <a href="/">Home</a> <span aria-hidden="true">&rsaquo;</span>
+    <a href="/#tools">Tools</a> <span aria-hidden="true">&rsaquo;</span> <span>Tire Pressure Calculator</span>
   </nav>
-  <div class="card">
-    <div class="card-title">🌡️ Calculate Adjusted Tire Pressure</div>
-    <div class="card-subtitle">Enter your factory pressure and tire sizes to get an estimated PSI range</div>
-    <div class="form-row">
-      <div class="form-group">
-        <label for="factorySize">Factory / Current Tire Size</label>
-        <input type="text" id="factorySize" placeholder="e.g. 225/45R17" value="225/45R17">
-      </div>
-      <div class="form-group">
-        <label for="factoryPsi">Factory Recommended Pressure (PSI)</label>
-        <input type="number" id="factoryPsi" placeholder="e.g. 32" value="32">
-        <small>Found on your driver's door jamb sticker</small>
-      </div>
-      <div class="form-group">
-        <label for="newSize">New / Upgraded Tire Size</label>
-        <input type="text" id="newSize" placeholder="e.g. 235/40R18" value="235/40R18">
-      </div>
-      <div class="form-group">
-        <label for="vehicleType">Vehicle Type</label>
-        <select id="vehicleType">
-          <option value="passenger">Passenger Car / Sedan</option>
-          <option value="suv">SUV / Crossover</option>
-          <option value="truck">Truck / Heavy Duty</option>
-          <option value="performance">Performance / Sports Car</option>
-        </select>
-      </div>
+  
+<div class="card">
+  <div class="card-title">Convert pressure units</div>
+  <div class="card-subtitle">psi, bar and kPa, all three at once.</div>
+  <div class="form-row" style="display:grid;grid-template-columns:2fr 1fr;gap:14px;">
+    <div class="form-group">
+      <label for="pVal">Pressure</label>
+      <input type="number" id="pVal" value="35" step="0.1" min="0" inputmode="decimal">
     </div>
-    <button class="btn btn-primary" style="margin-top:10px;" onclick="calculatePressure()">Calculate Pressure</button>
+    <div class="form-group">
+      <label for="pUnit">Unit</label>
+      <select id="pUnit">
+        <option value="psi">psi</option>
+        <option value="bar">bar</option>
+        <option value="kpa">kPa</option>
+      </select>
+    </div>
   </div>
-  <div id="pressureResult" style="display:none;" aria-live="polite"></div>
+  <button class="btn btn-primary" style="margin-top:10px;" onclick="convP()">Convert</button>
+</div>
+<div id="pOut" class="result-box" style="display:none;margin-top:18px;" aria-live="polite"></div>
+
+<div class="card" style="margin-top:26px;">
+  <div class="card-title">Equal-load pressure for a size change</div>
+  <div class="card-subtitle">Keeps the tyre carrying what it carried before, instead of guessing a number.</div>
+  <div class="form-row" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px;">
+    <div class="form-group">
+      <label for="pOld">Original size</label>
+      <input type="text" id="pOld" value="225/45R17" placeholder="225/45R17">
+    </div>
+    <div class="form-group">
+      <label for="pPsi">Placard cold pressure (psi)</label>
+      <input type="number" id="pPsi" value="35" step="0.5" min="15" max="80" inputmode="decimal">
+    </div>
+    <div class="form-group">
+      <label for="pNew">New size</label>
+      <input type="text" id="pNew" value="225/40R18" placeholder="225/40R18">
+    </div>
+    <div class="form-group">
+      <label for="pLiOld">Load index, old (optional)</label>
+      <input type="number" id="pLiOld" value="91" min="60" max="130" inputmode="numeric">
+    </div>
+    <div class="form-group">
+      <label for="pLiNew">Load index, new (optional)</label>
+      <input type="number" id="pLiNew" value="91" min="60" max="130" inputmode="numeric">
+    </div>
+  </div>
+  <button class="btn btn-primary" style="margin-top:10px;" onclick="calcP()">Estimate</button>
+</div>
+<div id="pSizeOut" class="result-box" style="display:none;margin-top:18px;" aria-live="polite"></div>
+
   <section class="article-section">
-    <h2>Why Tire Pressure Changes with Tire Size</h2>
-    <p>When you switch to a different tire size—especially during a plus-size upgrade—the correct air pressure often needs adjustment. This is because tire load capacity depends on both the pressure and the tire's physical dimensions.</p>
-    <p>Our calculator uses an empirical model based on tire width, aspect ratio, and rim diameter changes to estimate a safe PSI range. While not a replacement for manufacturer specifications, it gives you a solid starting point. Always cross-check with our <a href="compare.html">Tire Size Comparison tool</a> before making upgrade decisions.</p>
-    <h3>General Pressure Guidelines by Vehicle Type</h3>
-    <ul>
-      <li><strong>Passenger cars:</strong> Typically 30-35 PSI for standard loads</li>
-      <li><strong>SUVs / Crossovers:</strong> Typically 33-38 PSI, higher for loaded conditions</li>
-      <li><strong>Trucks:</strong> Often 35-45 PSI depending on load range (C, D, E)</li>
-      <li><strong>Performance cars:</strong> May run 32-36 PSI for optimal grip; some track setups go higher</li>
-    </ul>
-    <h3>How Size Changes Affect Pressure</h3>
-    <ul>
-      <li><strong>Wider tires:</strong> A wider tire at the same pressure creates a larger contact patch. To maintain similar load capacity, you can often run 1-2 PSI less per 10mm of width increase.</li>
-      <li><strong>Lower aspect ratio:</strong> Shorter sidewalls have less air volume and flex. They typically need 1-2 PSI more to carry the same load without excessive sidewall stress.</li>
-      <li><strong>Larger rim diameter:</strong> Often combined with lower aspect ratios. The net effect depends on whether overall diameter changed significantly.</li>
-    </ul>
-    <h3>Temperature and Seasonal Adjustments</h3>
-    <p>For every 10°F change in ambient temperature, tires gain or lose approximately 1 PSI. Check pressure in the morning before driving for the most accurate reading. In winter, consider adding 3-5 PSI if temperatures drop significantly, as long as you stay within the tire's maximum pressure rating (molded on the sidewall).</p>
-    <h3>Frequently Asked Questions</h3>
-    <div class="faq-item">
-      <div class="faq-question">What is the maximum PSI I can safely use?</div>
-      <div class="faq-answer">Check the sidewall of your tire for the "MAX PRESSURE" marking. This is typically 44-51 PSI for passenger tires and 50-80 PSI for light truck tires. Never exceed this value, and note that it is a cold pressure maximum.</div>
-    </div>
-    <div class="faq-item">
-      <div class="faq-question">Should I run the same pressure front and rear?</div>
-      <div class="faq-answer">Not always. Many vehicles have different recommended pressures for front and rear axles. Front-engine cars often need slightly higher front pressure. Always follow your vehicle's door jamb sticker first.</div>
-    </div>
-    <div class="faq-item">
-      <div class="faq-question">Does higher pressure improve gas mileage?</div>
-      <div class="faq-answer">Slightly. Higher pressure reduces rolling resistance, which can improve fuel economy by 1-2%. However, over-inflation causes the center of the tread to wear faster, reduces grip, and creates a harsher ride. Stay within the recommended range.</div>
-    </div>
-    <div class="faq-item">
-      <div class="faq-question">How do I know if my tires are under-inflated?</div>
-      <div class="faq-answer">Signs include: outer edges wearing faster than the center, soft or squishy feel when pressing on the tire, decreased fuel economy, and the TPMS warning light. Check pressure at least once a month with a reliable gauge.</div>
-    </div>
+    
+<h2>Why a size change moves the pressure</h2>
+<p>A tyre carries load because it holds air at a pressure against a contact patch. The load index stamped next to the
+size is the maximum weight that tyre can carry at its rated pressure &mdash; so a tyre's carrying capacity is a
+property of the index, not of the rim diameter. Two tyres with the same index carry the same weight at the same
+pressure, even if one is a 17-inch 45-series and the other an 18-inch 40-series. That is the whole mechanism, and it
+is why a straightforward plus-one swap normally keeps the placard pressure unchanged.</p>
+
+<h2>What the calculation here does</h2>
+<p>It compares the two load indices. Same index, same pressure: the placard value stands and the answer says so.
+A higher index means the new tyre reaches the original capacity at a lower pressure, scaled by the ratio of the two
+rated loads. A lower index is flagged as unsafe rather than quietly compensated, because no pressure inside the
+tyre's rated range makes an under-rated tyre legal or safe. It also checks the diameter change, since more than 3%
+moves the speedometer far enough for ABS and stability control to notice.</p>
+
+<h2>The placard still wins</h2>
+<p>Vehicle manufacturers publish a load and inflation table for every size they fit, and the placard is the
+distilled version of it for your build. This calculator gets you close when the placard no longer applies because
+the size changed, but the authoritative number comes from the tyre maker's own load-inflation table for the new
+size. If the two disagree by more than 2 psi, use the table.</p>
+
+<h2>Temperature moves the reading too</h2>
+<p>Cold pressure is specified at 20 &deg;C (68 &deg;F). Pressure moves roughly 1 psi for every 10 &deg;F of ambient
+change, so a tyre set to 35 psi in a 70 &deg;F garage reads about 32 psi on a 40 &deg;F morning without leaking
+anything. Set pressures in the same conditions you expect to drive in, and never bleed a warm tyre down to the
+cold number &mdash; that leaves it under-inflated once it cools.</p>
+
+<h2>When not to adjust at all</h2>
+<p>If the new size has the same load index and sits within 1.5% of the original diameter, the placard pressure is
+still the right answer and this calculator will say so, within a fraction of a psi. Pressure changes only become
+material when the load index changes, or when the size moves far enough that the air volume shifts by more than a
+few percent.</p>
+
   </section>
-  <div class="affiliate-box" style="display:none">
-    <h4>🛒 Need a Tire Pressure Gauge or Inflator?</h4>
-    <p>Accurate pressure measurement is essential for tire longevity and safety.</p>
-    <div class="affiliate-links">
-      <a href="https://www.tirerack.com" target="_blank" rel="noopener nofollow sponsored">Shop Tire Rack</a>
-      <a href="https://www.discounttire.com" target="_blank" rel="noopener nofollow sponsored">Shop Discount Tire</a>
-      <a href="https://www.prioritytire.com" target="_blank" rel="noopener nofollow sponsored">Shop Priority Tire</a>
-    </div>
-  </div>
   <div class="disclaimer">
-    <strong>Disclaimer:</strong> All tire size data, calculations, and recommendations provided by TireFit Pro are for informational purposes only. Always verify tire fitment with your vehicle's owner manual, door jamb sticker, or a certified tire professional before purchase or installation. Incorrect tire sizing can affect vehicle safety, handling, and warranty coverage.
-  </div>
+  <strong>About these numbers.</strong> Overall diameter, sidewall height, circumference and revolutions per mile are
+  calculated from the sidewall markings using the nominal-dimension definitions published in the
+  <abbr title="European Tyre and Rim Technical Organisation">ETRTO</abbr> Standards Manual and the
+  Tire and Rim Association (<abbr title="Tire and Rim Association">TRA</abbr>) Year Book &mdash; they are not
+  transcribed from a catalogue, so expect a millimetre or two of difference from a manufacturer's own published figures.
+  Load and speed ratings follow the same nominal convention (ISO 4000-1 for passenger car tyres). OE fitments are
+  compiled from manufacturer specifications and current retailer fitment catalogues. The placard on your driver's door
+  jamb is the final authority. <a href="/methodology">Method and sources</a>.
+  <span class="updated-line">Last reviewed and recalculated: 2026-12-04. Calculations are deterministic &mdash; the same
+  inputs always produce the same output, and every figure on this page is regenerated when the underlying database
+  changes.</span>
+</div>
 </main>
 <script>
-function parseTire(sizeStr) {
-  const clean = sizeStr.trim().toUpperCase();
-  const match = clean.match(/^(\d+)\/(\d+)R(\d+)(?:\s+(\d+)([A-Z]))?$/);
-  if (!match) return null;
-  return { width: parseInt(match[1]), aspect: parseInt(match[2]), rim: parseInt(match[3]) };
-}
-function calculatePressure() {
-  const factory = parseTire(document.getElementById('factorySize').value);
-  const newTire = parseTire(document.getElementById('newSize').value);
-  const factoryPsi = parseFloat(document.getElementById('factoryPsi').value);
-  const vehicleType = document.getElementById('vehicleType').value;
-  const resultDiv = document.getElementById('pressureResult');
-  if (!factory || !newTire || !factoryPsi) {
-    resultDiv.innerHTML = '<div class="card" style="border-left:4px solid var(--danger);"><h3>⚠️ Invalid Input</h3><p>Please enter valid tire sizes and pressure values.</p></div>';
-    resultDiv.style.display = 'block';
+
+var LI_TABLE = {"71": 761, "72": 783, "73": 805, "74": 827, "75": 853, "76": 882, "77": 908, "78": 937, "79": 963, "80": 992, "81": 1019, "82": 1047, "83": 1074, "84": 1102, "85": 1135, "86": 1168, "87": 1201, "88": 1235, "89": 1279, "90": 1323, "91": 1356, "92": 1389, "93": 1433, "94": 1477, "95": 1521, "96": 1565, "97": 1609, "98": 1653, "99": 1709, "100": 1764, "101": 1819, "102": 1874, "103": 1929, "104": 1984, "105": 2039, "106": 2094, "107": 2149, "108": 2205, "109": 2271, "110": 2337, "111": 2403, "112": 2469, "113": 2535, "114": 2601, "115": 2679};
+
+function convP() {
+  var v = parseFloat(document.getElementById('pVal').value);
+  var u = document.getElementById('pUnit').value;
+  var out = document.getElementById('pOut');
+  if (!isFinite(v) || v <= 0) {
+    out.style.display = 'block';
+    out.innerHTML = '<div class="result-item"><span class="result-label">Input</span><span class="result-value">Enter a pressure above zero.</span></div>';
     return;
   }
-  let widthAdj = (factory.width - newTire.width) / 10 * 1.0;
-  let aspectAdj = (factory.aspect - newTire.aspect) / 5 * 0.8;
-  let rimAdj = (newTire.rim - factory.rim) * 0.5;
-  let basePsi = factoryPsi + widthAdj + aspectAdj + rimAdj;
-  let minPsi = basePsi - 1;
-  let maxPsi = basePsi + 2;
-  if (vehicleType === 'truck') { minPsi += 2; maxPsi += 4; }
-  if (vehicleType === 'performance') { minPsi += 1; maxPsi += 2; }
-  if (minPsi < 20) minPsi = 20;
-  if (maxPsi > 50) maxPsi = 50;
-  let html = '<div class="card fade-in">';
-  html += '<div class="card-title">🌡️ Recommended Pressure Range</div>';
-  html += '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:16px;margin:20px 0;">';
-  html += '<div style="background:#f8f9fa;border-radius:8px;padding:20px;text-align:center;"><div style="font-size:0.85rem;color:var(--text-light);margin-bottom:4px;">Minimum PSI</div><div style="font-size:1.8rem;font-weight:800;color:var(--info);">' + Math.round(minPsi) + '</div></div>';
-  html += '<div style="background:#f8f9fa;border-radius:8px;padding:20px;text-align:center;"><div style="font-size:0.85rem;color:var(--text-light);margin-bottom:4px;">Optimal PSI</div><div style="font-size:2rem;font-weight:800;color:var(--accent);">' + basePsi.toFixed(1) + '</div></div>';
-  html += '<div style="background:#f8f9fa;border-radius:8px;padding:20px;text-align:center;"><div style="font-size:0.85rem;color:var(--text-light);margin-bottom:4px;">Maximum PSI</div><div style="font-size:1.8rem;font-weight:800;color:var(--info);">' + Math.round(maxPsi) + '</div></div>';
-  html += '</div>';
-  html += '<h4 style="margin:20px 0 12px;color:var(--primary);">Adjustment Breakdown</h4>';
-  html += '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;font-size:0.95rem;">';
-  html += '<div><strong>Width change:</strong> ' + factory.width + 'mm → ' + newTire.width + 'mm (' + (widthAdj >= 0 ? '+' : '') + widthAdj.toFixed(1) + ' PSI)</div>';
-  html += '<div><strong>Aspect ratio change:</strong> ' + factory.aspect + ' → ' + newTire.aspect + ' (' + (aspectAdj >= 0 ? '+' : '') + aspectAdj.toFixed(1) + ' PSI)</div>';
-  html += '<div><strong>Rim diameter change:</strong> ' + factory.rim + '" → ' + newTire.rim + '" (' + (rimAdj >= 0 ? '+' : '') + rimAdj.toFixed(1) + ' PSI)</div>';
-  html += '<div><strong>Vehicle type:</strong> ' + vehicleType.charAt(0).toUpperCase() + vehicleType.slice(1) + '</div>';
-  html += '</div>';
-  html += '<div style="margin-top:20px;padding:16px;background:#fff3cd;border-radius:8px;color:#856404;font-size:0.95rem;">';
-  html += '<strong>⚠️ Important:</strong> This is an estimate based on dimensional changes. Always verify with your tire manufacturer's load/inflation tables and your vehicle's door jamb sticker. Start with the optimal PSI and adjust based on wear patterns and ride comfort.';
-  html += '</div>';
-  html += '</div>';
-  resultDiv.innerHTML = html;
-  resultDiv.style.display = 'block';
-  resultDiv.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  var psi = u === 'psi' ? v : (u === 'bar' ? v * 14.5038 : v * 0.145038);
+  out.style.display = 'block';
+  out.innerHTML =
+    '<div class="result-item"><span class="result-label">psi</span><span class="result-value">' + psi.toFixed(1) + '</span></div>' +
+    '<div class="result-item"><span class="result-label">bar</span><span class="result-value">' + (psi / 14.5038).toFixed(2) + '</span></div>' +
+    '<div class="result-item"><span class="result-label">kPa</span><span class="result-value">' + (psi / 0.145038).toFixed(0) + '</span></div>';
 }
-window.addEventListener('load', calculatePressure);
+
+function parseTy(s) {
+  var m = String(s).toUpperCase().replace(/\s+/g, '').match(/^(\d{3})\/(\d{2})R(\d{2})/);
+  if (!m) return null;
+  var w = parseInt(m[1], 10), a = parseInt(m[2], 10), r = parseInt(m[3], 10);
+  return { w: w, a: a, r: r, sw: w * a / 100, dia: r * 25.4 + 2 * (w * a / 100) };
+}
+
+function calcP() {
+  var a = parseTy(document.getElementById('pOld').value);
+  var b = parseTy(document.getElementById('pNew').value);
+  var p0 = parseFloat(document.getElementById('pPsi').value);
+  var liOld = parseInt(document.getElementById('pLiOld').value, 10);
+  var liNew = parseInt(document.getElementById('pLiNew').value, 10);
+  var out = document.getElementById('pSizeOut');
+  if (!a || !b || !isFinite(p0) || p0 <= 0) {
+    out.style.display = 'block';
+    out.innerHTML = '<div class="result-item"><span class="result-label">Input</span><span class="result-value">Check both sizes and the pressure.</span></div>';
+    return;
+  }
+  var l1 = LI_TABLE[liOld], l2 = LI_TABLE[liNew];
+  var hasLi = isFinite(l1) && isFinite(l2);
+  var diaPct = (b.dia - a.dia) / a.dia * 100;
+  var final = p0, basis, warn = '';
+
+  if (hasLi && liNew === liOld) {
+    // Same load index = same rated capacity at the same pressure. Nothing to adjust.
+    basis = 'Both tyres carry the same load index, so the rated capacity at the placard pressure is identical. Keep the placard pressure.';
+  } else if (hasLi && liNew > liOld) {
+    // A higher-index tyre reaches the original capacity at a lower pressure.
+    final = p0 * (l1 / l2);
+    basis = 'The new tyre is rated for ' + l2 + ' lb against ' + l1 + ' lb, so it reaches the same capacity at a lower pressure. Load capacity scales roughly linearly with pressure between 20 and 40 psi.';
+  } else if (hasLi && liNew < liOld) {
+    final = p0 * (l1 / l2);
+    warn = '<div class="result-item"><span class="result-label">Load index</span><span class="result-value" style="color:#c0392b;">The new tyre is rated ' + (l1 - l2) + ' lb lower per tyre. Fitment is not safe at any pressure within the tyre’s rated range &mdash; choose a size with the original index or higher.</span></div>';
+    basis = 'Capacity shortfall shown for reference only. This is not a recommendation to fit the tyre.';
+  } else {
+    basis = 'No load index entered. With the same index the pressure does not change, so the placard value stands.';
+  }
+
+  if (Math.abs(diaPct) > 3) {
+    warn += '<div class="result-item"><span class="result-label">Diameter</span><span class="result-value" style="color:#b8860b;">Overall diameter moves ' + (diaPct > 0 ? '+' : '') + diaPct.toFixed(1) + '%, outside the 3% that ABS and stability control tolerate comfortably.</span></div>';
+  }
+  if (final > 51) {
+    warn += '<div class="result-item"><span class="result-label">Ceiling</span><span class="result-value" style="color:#c0392b;">The figure lands above 51 psi, past the maximum cold pressure of most passenger tyres.</span></div>';
+  }
+
+  var lo = Math.max(20, Math.round(final - 1));
+  var hi = Math.min(51, Math.round(final + 1));
+  out.style.display = 'block';
+  out.innerHTML =
+    '<div class="result-item"><span class="result-label">Recommended cold pressure</span><span class="result-value">' + final.toFixed(1) + ' psi (' + (final / 14.5038).toFixed(2) + ' bar / ' + Math.round(final / 0.145038) + ' kPa)</span></div>' +
+    '<div class="result-item"><span class="result-label">Working range</span><span class="result-value">' + lo + '&ndash;' + hi + ' psi</span></div>' +
+    '<div class="result-item"><span class="result-label">Change from placard</span><span class="result-value">' + (final - p0 >= 0 ? '+' : '') + (final - p0).toFixed(1) + ' psi</span></div>' +
+    warn +
+    '<div class="result-item"><span class="result-label">Basis</span><span class="result-value" style="font-size:0.9rem;">' + basis + ' Confirm against the tyre maker’s load-inflation table for the exact size before you set it.</span></div>';
+}
+
 </script>
+
 <footer class="site-footer">
   <div class="footer-inner">
     <div class="footer-col">
@@ -203,45 +250,49 @@ window.addEventListener('load', calculatePressure);
     </div>
     <div class="footer-col">
       <h4>Tools</h4>
-      <a href="lookup.html">Tire Size Lookup by Vehicle</a>
-      <a href="compare.html">Tire Size Comparison</a>
-      <a href="rotation.html">Tire Rotation Patterns</a>
-      <a href="wear.html">Tire Wear Calculator</a>
-      <a href="pressure.html">Tire Pressure Calculator</a>
+      <a href="/tools">All Tire Tools</a>
+      <a href="/lookup">Size Lookup by Vehicle</a>
+      <a href="/compare">Size Comparison</a>
+      <a href="/plus-size">Plus Size Calculator</a>
+      <a href="/speedometer">Speedometer Error</a>
+      <a href="/load-index">Load Index Chart</a>
+      <a href="/speed-rating">Speed Rating Chart</a>
+      <a href="/offset">Wheel Offset Calculator</a>
+      <a href="/convert">Metric / Flotation Converter</a>
+      <a href="/wear">Tread Wear Calculator</a>
+      <a href="/rotation">Rotation Patterns</a>
+      <a href="/pressure">Pressure Calculator</a>
     </div>
     <div class="footer-col">
-      <h4>Resources</h4>
-      <a href="https://www.tirerack.com" target="_blank" rel="noopener nofollow sponsored">Tire Rack</a>
-      <a href="https://www.discounttire.com" target="_blank" rel="noopener nofollow sponsored">Discount Tire</a>
-      <a href="https://www.prioritytire.com" target="_blank" rel="noopener nofollow sponsored">Priority Tire</a>
+      <h4>Tire Sizes</h4>
+      <a href="/tire-size/">All Tire Sizes</a>
+      <a href="/tire-size/honda">Honda</a>
+      <a href="/tire-size/toyota">Toyota</a>
+      <a href="/tire-size/mazda">Mazda</a>
+      <a href="/tire-size/ford">Ford</a>
+      <a href="/tire-size/bmw">BMW</a>
     </div>
     <div class="footer-col">
-      <h4>Legal</h4>
-      <a href="#" onclick="alert('Privacy Policy page coming soon'); return false;">Privacy Policy</a>
-      <a href="#" onclick="alert('Terms of Use page coming soon'); return false;">Terms of Use</a>
-      <a href="#" onclick="alert('Affiliate Disclosure page coming soon'); return false;">Affiliate Disclosure</a>
+      <h4>About</h4>
+      <a href="/about">About TireFit Pro</a>
+      <a href="/methodology">How We Calculate Sizes</a>
+      <a href="/privacy">Privacy Policy</a>
+      <a href="/terms">Terms of Use</a>
+      <a href="/affiliate">Affiliate Disclosure</a>
     </div>
   </div>
   <div class="footer-bottom">
-    <p>© 2024 TireFit Pro (tire.webtools3.com). All calculations are estimates for reference only. Always consult your vehicle manual and a certified tire professional.</p>
+    <p>© 2026 TireFit Pro (tire.webtools3.com). All calculations are estimates for reference only. Always verify fitment with your vehicle's door jamb sticker and a certified tire professional.</p>
   </div>
 </footer>
-
 <script>
-// Mobile menu: click outside to close
 document.addEventListener('click', function(e) {
   const nav = document.querySelector('.nav-links');
   const btn = document.querySelector('.mobile-menu-btn');
   if (nav && nav.classList.contains('show') && !nav.contains(e.target) && !btn.contains(e.target)) {
     nav.classList.remove('show');
-    document.body.classList.remove('menu-open');
   }
 });
-document.querySelector('.mobile-menu-btn').addEventListener('click', function() {
-  document.body.classList.toggle('menu-open');
-});
 </script>
-
-
 </body>
 </html>

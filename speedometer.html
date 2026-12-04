@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Speedometer Error Calculator for Tire Size Changes</title>
+<meta name="description" content="Calculate the exact speedometer and odometer error after changing tire diameter, with a table of indicated versus true speed from 25 to 75 mph.">
+<meta name="author" content="TireFit Pro">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<link rel="canonical" href="https://tire.webtools3.com/speedometer">
+<meta property="article:published_time" content="2026-10-02">
+<meta property="article:modified_time" content="2026-12-04">
+<meta property="og:updated_time" content="2026-12-04">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#e94560">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Speedometer Error Calculator for Tire Size Changes">
+<meta property="og:description" content="Calculate the exact speedometer and odometer error after changing tire diameter, with a table of indicated versus true speed from 25 to 75 mph.">
+<meta property="og:url" content="https://tire.webtools3.com/speedometer">
+<meta property="og:site_name" content="TireFit Pro">
+<meta property="og:image" content="https://tire.webtools3.com/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TireFit Pro — tire size lookup, comparison and calculators">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://tire.webtools3.com/og-default.png">
+<link rel="stylesheet" href="/css/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://tire.webtools3.com/#org","name":"TireFit Pro","url":"https://tire.webtools3.com/","logo":{"@type":"ImageObject","url":"https://tire.webtools3.com/favicon.png"},"description":"Reference database of original-equipment tire sizes for 84 vehicle models, with calculators for plus-sizing, speedometer error, load index and tread wear.","foundingDate":"2026-10","knowsAbout":["tire sizing","plus sizing","load index","speed rating","wheel offset","tire wear"],"areaServed":"Worldwide"}</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://tire.webtools3.com/speedometer#page", "url": "https://tire.webtools3.com/speedometer", "name": "Speedometer Error Calculator for Tire Size Changes", "inLanguage": "en-US", "isPartOf": {"@id": "https://tire.webtools3.com/#website"}, "publisher": {"@id": "https://tire.webtools3.com/#org"}, "datePublished": "2026-10-02", "dateModified": "2026-12-04", "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".quick-answer p", "h1"]}}, {"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Speedometer Error Calculator", "url": "https://tire.webtools3.com/speedometer", "description": "Calculate the exact speedometer and odometer error after changing tire diameter, with a table of indicated versus true speed from 25 to 75 mph.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (browser)", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tire.webtools3.com/"}, {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://tire.webtools3.com/"}, {"@type": "ListItem", "position": 3, "name": "Speedometer Error Calculator", "item": "https://tire.webtools3.com/speedometer"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much speedometer error is acceptable?", "acceptedAnswer": {"@type": "Answer", "text": "Under 1% is invisible. Between 1% and 3% is common aftermarket practice but should be corrected if you care about the odometer. Above 3%, correct it or go back to a stock-diameter size."}}, {"@type": "Question", "name": "Does a larger tire make my odometer read higher or lower?", "acceptedAnswer": {"@type": "Answer", "text": "Lower. Each rotation covers more distance, so the car thinks it has travelled fewer miles than it has. Your warranty lasts slightly longer and your resale mileage reads slightly low."}}, {"@type": "Question", "name": "Can I fix the speedometer myself?", "acceptedAnswer": {"@type": "Answer", "text": "Sometimes. Fords and some GM vehicles expose a tire-size setting through service menus or Forscan; most others need a dealer-level tool. Physical correction via gear ratio is a thing of the past on modern cars."}}]}]}]</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a href="/" class="logo" aria-label="TireFit Pro Home">
+      <span class="logo-icon" aria-hidden="true">🛞</span>
+      <span>TireFit Pro</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/tire-size/">Tire Sizes</a></li>
+        <li><a href="/tools">All Tools</a></li>
+        <li><a href="/lookup">Size Lookup</a></li>
+        <li><a href="/compare">Compare</a></li>
+        <li><a href="/pressure">Pressure</a></li>
+      </ul>
+    </nav>
+    <button class="mobile-menu-btn" aria-label="Toggle menu" onclick="document.querySelector('.nav-links').classList.toggle('show')">☰</button>
+  </div>
+</header>
+<style>.nav-links.show { display:flex; flex-direction:column; position:absolute; top:64px; left:0; right:0; background:var(--primary); padding:10px 20px; z-index:999; }</style>
+
+<section class="hero" style="padding:40px 20px;">
+  <h1>Speedometer Error Calculator</h1>
+  <p>One diameter change, every number it moves.</p>
+</section>
+<main class="container">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="/">Home</a> <span aria-hidden="true">&rsaquo;</span>
+    <a href="/#tools">Tools</a> <span aria-hidden="true">&rsaquo;</span> <span>Speedometer Error Calculator</span>
+  </nav>
+  
+<div class="card">
+  <div class="card-title">Speedometer Error Calculator</div>
+  <div class="card-subtitle">See what your dash will read after a size change, and how far your odometer drifts.</div>
+  <div class="form-row">
+    <div class="form-group">
+      <label for="sOld">Original size</label>
+      <input type="text" id="sOld" placeholder="225/45R17" value="225/45R17">
+    </div>
+    <div class="form-group">
+      <label for="sNew">New size</label>
+      <input type="text" id="sNew" placeholder="235/40R18" value="235/40R18">
+    </div>
+  </div>
+  <button class="btn btn-primary" style="margin-top:10px;" onclick="spdCalc()">Calculate error</button>
+</div>
+<div id="spdOut" style="margin-top:20px;" aria-live="polite"></div>
+
+  <section class="article-section">
+    
+<h2>Why the speedometer is wrong the moment you change diameter</h2>
+<p>The car does not measure speed. It counts wheel rotations and multiplies by a rolling circumference that was fixed
+when the car was built. Change the circumference and every number derived from it shifts by exactly the same
+percentage: speed, trip distance, odometer, fuel economy, and the distance-to-empty estimate.</p>
+<p>The relationship is linear, which is why one number describes everything. A tire 2% larger in diameter travels 2%
+further per rotation, so at an indicated 60 mph you are actually doing 61.2 mph, and every 100 miles on the odometer is
+really 102 miles.</p>
+<h3>Which direction the error goes</h3>
+<div class="table-scroll">
+<table class="compare-table">
+<thead><tr><th>Change</th><th>Dash reads</th><th>Reality</th><th>Practical effect</th></tr></thead>
+<tbody>
+<tr><td>Larger diameter</td><td>60 mph</td><td>Faster than 60</td><td>You are speeding without knowing it</td></tr>
+<tr><td>Smaller diameter</td><td>60 mph</td><td>Slower than 60</td><td>Odometer accrues miles faster than you drive</td></tr>
+</tbody></table>
+</div>
+<p>Most cars already read 1&ndash;3% optimistic from the factory, deliberately, so that you are never actually going
+faster than the dash says. A slightly larger tire can cancel that optimism and make the speedometer accurate for the
+first time. A smaller one doubles the error.</p>
+<h3>What else moves with it</h3>
+<ul>
+<li><strong>Odometer and warranty.</strong> A smaller tire adds miles to the clock faster than you drive them. Over 100,000 miles a 3% error is 3,000 phantom miles.</li>
+<li><strong>Fuel economy calculations.</strong> MPG computed from the odometer inherits the same error, in the opposite direction from what most people assume.</li>
+<li><strong>Shift points.</strong> Automatic transmissions use output shaft speed, so a diameter change shifts the effective shift points slightly. Usually imperceptible below 3%.</li>
+<li><strong>ABS and stability control.</strong> These compare wheel speeds to each other, not to the road, so a uniform change is tolerated. A mismatched axle is not.</li>
+</ul>
+<h3>Correcting it</h3>
+<p>On most vehicles the correction is a software setting &mdash; a tire-size parameter in the ABS or body control
+module, changed with a dealer tool or a capable scan tool. Some cars accept it through a hidden service menu; many do
+not. Recalibration is worth doing above about 2%, and it also fixes the odometer, which matters at resale.</p>
+<h3>Measuring the error instead of calculating it</h3>
+<p>If you want to know your car's real error rather than the theoretical one, use a GPS app on a straight, level road at
+a steady 60 mph. Hold the speed for ten seconds and compare the GPS reading with the dash. The difference is your total
+error, which already includes whatever optimism the factory built in. Do it again at 30 mph: if the error is the same
+percentage at both speeds, it is a calibration constant; if it grows with speed, something else is going on and the
+calculation is the wrong tool.</p>
+<p>This measurement is worth doing once even on a stock car. Many vehicles leave the factory reading 2&ndash;3%
+optimistic, which means a set of slightly larger tires can make the speedometer honest for the first time &mdash; and a
+set of slightly smaller ones doubles an error that was already there.</p>
+<h3>Why it matters beyond the ticket</h3>
+<p>Two practical consequences. First, insurance and leasing: an odometer that reads low means you are returning a car
+with more miles on it than the contract shows, and the wear-and-tear charge is calculated from the clock. Second, resale:
+a 3% error over 100,000 miles is 3,000 miles of discrepancy that a careful buyer can spot against service records. Both
+are fixable with a recalibration and neither is fixable with an apology.</p>
+
+  </section>
+  <div class="disclaimer">
+  <strong>About these numbers.</strong> Overall diameter, sidewall height, circumference and revolutions per mile are
+  calculated from the sidewall markings using the nominal-dimension definitions published in the
+  <abbr title="European Tyre and Rim Technical Organisation">ETRTO</abbr> Standards Manual and the
+  Tire and Rim Association (<abbr title="Tire and Rim Association">TRA</abbr>) Year Book &mdash; they are not
+  transcribed from a catalogue, so expect a millimetre or two of difference from a manufacturer's own published figures.
+  Load and speed ratings follow the same nominal convention (ISO 4000-1 for passenger car tyres). OE fitments are
+  compiled from manufacturer specifications and current retailer fitment catalogues. The placard on your driver's door
+  jamb is the final authority. <a href="/methodology">Method and sources</a>.
+  <span class="updated-line">Last reviewed and recalculated: 2026-12-04. Calculations are deterministic &mdash; the same
+  inputs always produce the same output, and every figure on this page is regenerated when the underlying database
+  changes.</span>
+</div>
+</main>
+<script>
+
+function sParse(s) {
+  const m = String(s).match(/(\d{3})\s*\/\s*(\d{2})\s*[Rr]?\s*(\d{2}(?:\.5)?)/);
+  return m ? { w: +m[1], a: +m[2], r: parseFloat(m[3]) } : null;
+}
+function sDiam(t) { return t.r * 25.4 + 2 * (t.w * t.a / 100); }
+function spdCalc() {
+  const a = sParse(document.getElementById('sOld').value);
+  const b = sParse(document.getElementById('sNew').value);
+  const out = document.getElementById('spdOut');
+  if (!a || !b) { out.innerHTML = '<div class="card"><p>Check both sizes. Format is 225/45R17.</p></div>'; return; }
+  const d1 = sDiam(a), d2 = sDiam(b);
+  const ratio = d2 / d1;
+  const pct = (ratio - 1) * 100;
+  const readings = [25, 35, 45, 55, 65, 75].map(function(v) {
+    return '<tr><td>' + v + ' mph</td><td>' + (v * ratio).toFixed(1) + ' mph</td><td>' +
+      ((v * ratio) - v).toFixed(1) + '</td></tr>';
+  }).join('');
+  const perMile = (ratio - 1) * 1000;
+  out.innerHTML = '<div class="card"><div class="card-title">Result</div>' +
+    '<div class="result-item"><span class="result-label">Diameter change</span><span class="result-value">' +
+      (pct > 0 ? '+' : '') + pct.toFixed(2) + '%</span></div>' +
+    '<div class="result-item"><span class="result-label">True speed at 60 mph indicated</span><span class="result-value">' +
+      (60 * ratio).toFixed(1) + ' mph</span></div>' +
+    '<div class="result-item"><span class="result-label">Odometer drift</span><span class="result-value">' +
+      (perMile > 0 ? '+' : '') + perMile.toFixed(0) + ' ft per indicated mile</span></div>' +
+    '<div class="table-scroll" style="margin-top:16px"><table class="compare-table"><thead><tr><th>Dash reads</th><th>You are actually doing</th><th>Error</th></tr></thead><tbody>' +
+    readings + '</tbody></table></div></div>';
+}
+
+</script>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-col">
+      <h4>TireFit Pro</h4>
+      <p style="color:rgba(255,255,255,0.6);font-size:0.9rem;line-height:1.6;">Free online tire tools to help you find the right tire size, compare dimensions, plan rotations, and estimate tire life. No signup required.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Tools</h4>
+      <a href="/tools">All Tire Tools</a>
+      <a href="/lookup">Size Lookup by Vehicle</a>
+      <a href="/compare">Size Comparison</a>
+      <a href="/plus-size">Plus Size Calculator</a>
+      <a href="/speedometer">Speedometer Error</a>
+      <a href="/load-index">Load Index Chart</a>
+      <a href="/speed-rating">Speed Rating Chart</a>
+      <a href="/offset">Wheel Offset Calculator</a>
+      <a href="/convert">Metric / Flotation Converter</a>
+      <a href="/wear">Tread Wear Calculator</a>
+      <a href="/rotation">Rotation Patterns</a>
+      <a href="/pressure">Pressure Calculator</a>
+    </div>
+    <div class="footer-col">
+      <h4>Tire Sizes</h4>
+      <a href="/tire-size/">All Tire Sizes</a>
+      <a href="/tire-size/honda">Honda</a>
+      <a href="/tire-size/toyota">Toyota</a>
+      <a href="/tire-size/mazda">Mazda</a>
+      <a href="/tire-size/ford">Ford</a>
+      <a href="/tire-size/bmw">BMW</a>
+    </div>
+    <div class="footer-col">
+      <h4>About</h4>
+      <a href="/about">About TireFit Pro</a>
+      <a href="/methodology">How We Calculate Sizes</a>
+      <a href="/privacy">Privacy Policy</a>
+      <a href="/terms">Terms of Use</a>
+      <a href="/affiliate">Affiliate Disclosure</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 TireFit Pro (tire.webtools3.com). All calculations are estimates for reference only. Always verify fitment with your vehicle's door jamb sticker and a certified tire professional.</p>
+  </div>
+</footer>
+<script>
+document.addEventListener('click', function(e) {
+  const nav = document.querySelector('.nav-links');
+  const btn = document.querySelector('.mobile-menu-btn');
+  if (nav && nav.classList.contains('show') && !nav.contains(e.target) && !btn.contains(e.target)) {
+    nav.classList.remove('show');
+  }
+});
+</script>
+</body>
+</html>

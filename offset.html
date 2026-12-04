@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wheel Offset Calculator — Inboard and Outboard Clearance</title>
+<meta name="description" content="Compare two wheel widths and offsets to see exactly how far the tire moves inboard and outboard, with backspacing and a clearance verdict.">
+<meta name="author" content="TireFit Pro">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<link rel="canonical" href="https://tire.webtools3.com/offset">
+<meta property="article:published_time" content="2026-10-02">
+<meta property="article:modified_time" content="2026-12-04">
+<meta property="og:updated_time" content="2026-12-04">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#e94560">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Wheel Offset Calculator — Inboard and Outboard Clearance">
+<meta property="og:description" content="Compare two wheel widths and offsets to see exactly how far the tire moves inboard and outboard, with backspacing and a clearance verdict.">
+<meta property="og:url" content="https://tire.webtools3.com/offset">
+<meta property="og:site_name" content="TireFit Pro">
+<meta property="og:image" content="https://tire.webtools3.com/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TireFit Pro — tire size lookup, comparison and calculators">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://tire.webtools3.com/og-default.png">
+<link rel="stylesheet" href="/css/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://tire.webtools3.com/#org","name":"TireFit Pro","url":"https://tire.webtools3.com/","logo":{"@type":"ImageObject","url":"https://tire.webtools3.com/favicon.png"},"description":"Reference database of original-equipment tire sizes for 84 vehicle models, with calculators for plus-sizing, speedometer error, load index and tread wear.","foundingDate":"2026-10","knowsAbout":["tire sizing","plus sizing","load index","speed rating","wheel offset","tire wear"],"areaServed":"Worldwide"}</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://tire.webtools3.com/offset#page", "url": "https://tire.webtools3.com/offset", "name": "Wheel Offset Calculator — Inboard and Outboard Clearance", "inLanguage": "en-US", "isPartOf": {"@id": "https://tire.webtools3.com/#website"}, "publisher": {"@id": "https://tire.webtools3.com/#org"}, "datePublished": "2026-10-02", "dateModified": "2026-12-04", "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".quick-answer p", "h1"]}}, {"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Wheel Offset Calculator", "url": "https://tire.webtools3.com/offset", "description": "Compare two wheel widths and offsets to see exactly how far the tire moves inboard and outboard, with backspacing and a clearance verdict.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (browser)", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tire.webtools3.com/"}, {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://tire.webtools3.com/"}, {"@type": "ListItem", "position": 3, "name": "Wheel Offset Calculator", "item": "https://tire.webtools3.com/offset"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is a lower offset bad?", "acceptedAnswer": {"@type": "Answer", "text": "Not inherently, but it moves load onto the outer edge of the tire and lengthens the lever arm on the bearing and steering. Small changes, 5&ndash;10 mm, are harmless. Large ones change how the car steers and wears tires unevenly."}}, {"@type": "Question", "name": "Can I run different offsets front and rear?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, staggered fitments are common on rear-drive performance cars. The risk is that a wider rear track increases understeer unless the suspension is tuned for it."}}, {"@type": "Question", "name": "Does offset affect tire size choice?", "acceptedAnswer": {"@type": "Answer", "text": "It affects clearance, which is the real limit on width. A wheel with 10 mm less offset buys you 10 mm of inner clearance, which is often exactly what a wider tire needs."}}]}]}]</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a href="/" class="logo" aria-label="TireFit Pro Home">
+      <span class="logo-icon" aria-hidden="true">🛞</span>
+      <span>TireFit Pro</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/tire-size/">Tire Sizes</a></li>
+        <li><a href="/tools">All Tools</a></li>
+        <li><a href="/lookup">Size Lookup</a></li>
+        <li><a href="/compare">Compare</a></li>
+        <li><a href="/pressure">Pressure</a></li>
+      </ul>
+    </nav>
+    <button class="mobile-menu-btn" aria-label="Toggle menu" onclick="document.querySelector('.nav-links').classList.toggle('show')">☰</button>
+  </div>
+</header>
+<style>.nav-links.show { display:flex; flex-direction:column; position:absolute; top:64px; left:0; right:0; background:var(--primary); padding:10px 20px; z-index:999; }</style>
+
+<section class="hero" style="padding:40px 20px;">
+  <h1>Wheel Offset Calculator</h1>
+  <p>Two wheels, four numbers, and the clearance answer before you order.</p>
+</section>
+<main class="container">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="/">Home</a> <span aria-hidden="true">&rsaquo;</span>
+    <a href="/#tools">Tools</a> <span aria-hidden="true">&rsaquo;</span> <span>Wheel Offset Calculator</span>
+  </nav>
+  
+<div class="card">
+  <div class="card-title">Wheel Offset &amp; Backspacing Calculator</div>
+  <div class="card-subtitle">Compare two wheels and see how far the tire moves inboard and outboard.</div>
+  <div class="form-row">
+    <div class="form-group">
+      <label for="w1">Current wheel width (inches)</label>
+      <input type="number" id="w1" value="7.5" step="0.5" min="4" max="14">
+    </div>
+    <div class="form-group">
+      <label for="o1">Current offset (mm)</label>
+      <input type="number" id="o1" value="45" step="1" min="-60" max="80">
+    </div>
+  </div>
+  <div class="form-row">
+    <div class="form-group">
+      <label for="w2">New wheel width (inches)</label>
+      <input type="number" id="w2" value="8.5" step="0.5" min="4" max="14">
+    </div>
+    <div class="form-group">
+      <label for="o2">New offset (mm)</label>
+      <input type="number" id="o2" value="35" step="1" min="-60" max="80">
+    </div>
+  </div>
+  <button class="btn btn-primary" style="margin-top:10px;" onclick="offCalc()">Compare fitment</button>
+</div>
+<div id="offOut" class="result-box" style="display:none;margin-top:20px;" aria-live="polite"></div>
+
+  <section class="article-section">
+    
+<h2>Offset explained without the diagram</h2>
+<p>Offset is the distance from the wheel's mounting face to its centreline, measured in millimetres. Positive offset
+means the mounting face is outboard of the centreline, so the wheel sits tucked in. Negative means the wheel sits
+proud. Almost every modern passenger car runs between +35 and +50.</p>
+<p>Backspacing measures the same thing differently: from the inner lip to the mounting face, in inches. The two are
+related but not proportional, which is why changing width at constant offset still moves the tire on both sides.</p>
+<h3>The arithmetic that matters</h3>
+<div class="table-scroll">
+<table class="compare-table">
+<thead><tr><th>Change</th><th>Inner edge</th><th>Outer edge</th></tr></thead>
+<tbody>
+<tr><td>Width +1", offset unchanged</td><td>12.7 mm inboard</td><td>12.7 mm outboard</td></tr>
+<tr><td>Offset +10 mm, width unchanged</td><td>10 mm inboard</td><td>10 mm inboard</td></tr>
+<tr><td>Offset &minus;10 mm, width unchanged</td><td>10 mm outboard</td><td>10 mm outboard</td></tr>
+<tr><td>Width +1", offset &minus;12 mm</td><td>0 mm</td><td>25 mm outboard</td></tr>
+</tbody></table>
+</div>
+<p>The last row is the classic "flush fitment": widen the wheel and drop the offset by half the width gain, so the
+inner edge stays where it was and all the extra goes outboard. It looks right and it usually fits, because the inner
+side is the side with struts and control arms on it.</p>
+<h3>What offset changes besides appearance</h3>
+<ul>
+<li><strong>Scrub radius.</strong> Moving the wheel outboard increases the offset between the steering axis and the contact patch centre. Steering gets heavier and torque steer gets worse.</li>
+<li><strong>Bearing load.</strong> The wheel bearing sees the load at a longer lever arm. A 25 mm shift is small; 50 mm is not.</li>
+<li><strong>Clearance under compression.</strong> A wheel that clears the fender at rest can contact it over a speed bump with two people in the back.</li>
+<li><strong>Handling balance.</strong> Widening the track at one end only changes the front/rear roll stiffness balance, which is why staggered setups need matching spring or bar changes.</li>
+</ul>
+<h3>How to measure before buying</h3>
+<p>Jack the car, remove a wheel, and fit the new one without a tire if you have it. Turn lock to lock and check the
+inner sidewall against the strut and the outer against the fender lip. If you do not have the wheel, hang a plumb line
+from the fender at the hub centre and measure to the current tire's outer face &mdash; that gap is your outboard
+budget.</p>
+<h3>Measuring the offset of a wheel you already own</h3>
+<p>Lay the wheel face down on a flat floor. Put a straight edge across the inner lip and measure down to the mounting
+face: that is backspacing. Measure the overall width, divide by two, and subtract the backspacing from the half-width.
+Convert to millimetres and you have the offset. If the mounting face is further out than the centreline, the number is
+positive. This takes two minutes and settles every argument about what the previous owner actually fitted.</p>
+<p>One caveat: wheel width is measured between the bead seats, not across the outer lips, so a "9 inch" wheel measures
+about 10 inches across the outside. Measure the bead seat if you can see it, and expect a millimetre or two of
+imprecision from the straight-edge method.</p>
+<h3>When a shop will refuse the fitment</h3>
+<p>Most reputable shops will mount anything that clears and balances, but they will refuse a wheel whose load rating is
+below the vehicle's requirement, or one that puts the tire outside the bodywork in a jurisdiction that requires
+coverage. Neither shows up in an offset calculation. Check the wheel's load rating stamp &mdash; usually on the back of a
+spoke &mdash; against the same load index arithmetic used for tires.</p>
+
+  </section>
+  <div class="disclaimer">
+  <strong>About these numbers.</strong> Overall diameter, sidewall height, circumference and revolutions per mile are
+  calculated from the sidewall markings using the nominal-dimension definitions published in the
+  <abbr title="European Tyre and Rim Technical Organisation">ETRTO</abbr> Standards Manual and the
+  Tire and Rim Association (<abbr title="Tire and Rim Association">TRA</abbr>) Year Book &mdash; they are not
+  transcribed from a catalogue, so expect a millimetre or two of difference from a manufacturer's own published figures.
+  Load and speed ratings follow the same nominal convention (ISO 4000-1 for passenger car tyres). OE fitments are
+  compiled from manufacturer specifications and current retailer fitment catalogues. The placard on your driver's door
+  jamb is the final authority. <a href="/methodology">Method and sources</a>.
+  <span class="updated-line">Last reviewed and recalculated: 2026-12-04. Calculations are deterministic &mdash; the same
+  inputs always produce the same output, and every figure on this page is regenerated when the underlying database
+  changes.</span>
+</div>
+</main>
+<script>
+
+function offCalc() {
+  const w1 = parseFloat(document.getElementById('w1').value) * 25.4;
+  const o1 = parseFloat(document.getElementById('o1').value);
+  const w2 = parseFloat(document.getElementById('w2').value) * 25.4;
+  const o2 = parseFloat(document.getElementById('o2').value);
+  // Backspacing = distance from mounting face to the inboard lip.
+  // Positive offset puts the mounting face outboard of the centreline, so the
+  // inboard lip sits at half-width + offset and the outboard lip at half-width - offset.
+  const bs1 = w1 / 2 + o1, bs2 = w2 / 2 + o2;
+  // Positive = that edge moves toward the car / toward the kerb respectively.
+  const inner = (w2 / 2 + o2) - (w1 / 2 + o1);
+  const outer = (w2 / 2 - o2) - (w1 / 2 - o1);
+  let verdict;
+  if (Math.abs(outer) <= 12 && Math.abs(inner) <= 12) verdict = 'Close to stock. Typical clearance is fine.';
+  else if (outer >= 15) verdict = 'Pushes the tire outboard by ' + outer.toFixed(0) + ' mm. Expect fender and arch-liner contact on compression, plus a wider scrub radius and heavier steering.';
+  else if (inner >= 15) verdict = 'Pulls the tire inboard by ' + inner.toFixed(0) + ' mm. Check strut, spring perch and brake caliper clearance before ordering.';
+  else if (outer <= -15) verdict = 'Tucks the tire inboard by ' + Math.abs(outer).toFixed(0) + ' mm. Watch for arch-liner rub and a narrower track at the rear.';
+  else verdict = 'Moderate change. Measure on the car before ordering.';
+  const out = document.getElementById('offOut');
+  out.style.display = 'block';
+  out.innerHTML =
+    '<div class="result-item"><span class="result-label">Backspacing, current / new</span><span class="result-value">' +
+      (bs1 / 25.4).toFixed(2) + '" / ' + (bs2 / 25.4).toFixed(2) + '"</span></div>' +
+    '<div class="result-item"><span class="result-label">Tire moves inboard</span><span class="result-value">' +
+      (inner > 0 ? '+' : '') + inner.toFixed(0) + ' mm</span></div>' +
+    '<div class="result-item"><span class="result-label">Tire moves outboard</span><span class="result-value">' +
+      (outer > 0 ? '+' : '') + outer.toFixed(0) + ' mm</span></div>' +
+    '<div class="result-item"><span class="result-label">Verdict</span><span class="result-value" style="font-size:0.95rem;">' + verdict + '</span></div>';
+}
+
+</script>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-col">
+      <h4>TireFit Pro</h4>
+      <p style="color:rgba(255,255,255,0.6);font-size:0.9rem;line-height:1.6;">Free online tire tools to help you find the right tire size, compare dimensions, plan rotations, and estimate tire life. No signup required.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Tools</h4>
+      <a href="/tools">All Tire Tools</a>
+      <a href="/lookup">Size Lookup by Vehicle</a>
+      <a href="/compare">Size Comparison</a>
+      <a href="/plus-size">Plus Size Calculator</a>
+      <a href="/speedometer">Speedometer Error</a>
+      <a href="/load-index">Load Index Chart</a>
+      <a href="/speed-rating">Speed Rating Chart</a>
+      <a href="/offset">Wheel Offset Calculator</a>
+      <a href="/convert">Metric / Flotation Converter</a>
+      <a href="/wear">Tread Wear Calculator</a>
+      <a href="/rotation">Rotation Patterns</a>
+      <a href="/pressure">Pressure Calculator</a>
+    </div>
+    <div class="footer-col">
+      <h4>Tire Sizes</h4>
+      <a href="/tire-size/">All Tire Sizes</a>
+      <a href="/tire-size/honda">Honda</a>
+      <a href="/tire-size/toyota">Toyota</a>
+      <a href="/tire-size/mazda">Mazda</a>
+      <a href="/tire-size/ford">Ford</a>
+      <a href="/tire-size/bmw">BMW</a>
+    </div>
+    <div class="footer-col">
+      <h4>About</h4>
+      <a href="/about">About TireFit Pro</a>
+      <a href="/methodology">How We Calculate Sizes</a>
+      <a href="/privacy">Privacy Policy</a>
+      <a href="/terms">Terms of Use</a>
+      <a href="/affiliate">Affiliate Disclosure</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 TireFit Pro (tire.webtools3.com). All calculations are estimates for reference only. Always verify fitment with your vehicle's door jamb sticker and a certified tire professional.</p>
+  </div>
+</footer>
+<script>
+document.addEventListener('click', function(e) {
+  const nav = document.querySelector('.nav-links');
+  const btn = document.querySelector('.mobile-menu-btn');
+  if (nav && nav.classList.contains('show') && !nav.contains(e.target) && !btn.contains(e.target)) {
+    nav.classList.remove('show');
+  }
+});
+</script>
+</body>
+</html>

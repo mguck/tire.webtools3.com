@@ -186,6 +186,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
+  color: #fff;
   font-size: 1.5rem;
   margin-bottom: 16px;
   color: #fff;
@@ -205,6 +206,7 @@ body {
 
 .tool-card .tool-tag {
   display: inline-block;
+  align-self: flex-start;
   margin-top: 14px;
   padding: 4px 12px;
   background: #f0f0f5;
@@ -768,4 +770,38 @@ body.menu-open {
 /* Smooth scroll for iOS */
 html {
   -webkit-overflow-scrolling: touch;
+}
+
+/* ---- Quick Answer (GEO) ----
+   放在 H1 之后的第一屏。目的：给搜索引擎和 LLM 一个 40-60 词、含 3 个以上数字的
+   完整答案段。AI 摘要与 Perplexity 引用优先抓这一块，而不是抓正文里的散句。 */
+.quick-answer {
+  max-width: 780px;
+  margin: 18px auto 6px;
+  padding: 16px 22px;
+  background: #fff;
+  border-left: 4px solid var(--accent);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  box-shadow: var(--shadow);
+  text-align: left;
+}
+.quick-answer p {
+  margin: 0;
+  font-size: 1.02rem;
+  line-height: 1.68;
+  color: var(--text);
+}
+.quick-answer strong { color: var(--secondary); }
+@media (max-width: 640px) {
+  .quick-answer { padding: 14px 16px; font-size: 1rem; }
+}
+
+/* 页脚里的复核日期：可见的新鲜度信号，也是 E-E-A-T 的一部分 */
+.updated-line {
+  display: block;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+  font-size: 0.82rem;
+  color: var(--text-light);
 }

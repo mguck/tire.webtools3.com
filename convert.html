@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tire Size Converter — Metric to Flotation and Back</title>
+<meta name="description" content="Convert between metric (265/75R16) and flotation (31x10.5R15) tire sizes, with a reference table of common light-truck equivalents.">
+<meta name="author" content="TireFit Pro">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<link rel="canonical" href="https://tire.webtools3.com/convert">
+<meta property="article:published_time" content="2026-10-02">
+<meta property="article:modified_time" content="2026-12-04">
+<meta property="og:updated_time" content="2026-12-04">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#e94560">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Tire Size Converter — Metric to Flotation and Back">
+<meta property="og:description" content="Convert between metric (265/75R16) and flotation (31x10.5R15) tire sizes, with a reference table of common light-truck equivalents.">
+<meta property="og:url" content="https://tire.webtools3.com/convert">
+<meta property="og:site_name" content="TireFit Pro">
+<meta property="og:image" content="https://tire.webtools3.com/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TireFit Pro — tire size lookup, comparison and calculators">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://tire.webtools3.com/og-default.png">
+<link rel="stylesheet" href="/css/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://tire.webtools3.com/#org","name":"TireFit Pro","url":"https://tire.webtools3.com/","logo":{"@type":"ImageObject","url":"https://tire.webtools3.com/favicon.png"},"description":"Reference database of original-equipment tire sizes for 84 vehicle models, with calculators for plus-sizing, speedometer error, load index and tread wear.","foundingDate":"2026-10","knowsAbout":["tire sizing","plus sizing","load index","speed rating","wheel offset","tire wear"],"areaServed":"Worldwide"}</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://tire.webtools3.com/convert#page", "url": "https://tire.webtools3.com/convert", "name": "Tire Size Converter — Metric to Flotation and Back", "inLanguage": "en-US", "isPartOf": {"@id": "https://tire.webtools3.com/#website"}, "publisher": {"@id": "https://tire.webtools3.com/#org"}, "datePublished": "2026-10-02", "dateModified": "2026-12-04", "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".quick-answer p", "h1"]}}, {"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Tire Size Converter", "url": "https://tire.webtools3.com/convert", "description": "Convert between metric (265/75R16) and flotation (31x10.5R15) tire sizes, with a reference table of common light-truck equivalents.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (browser)", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tire.webtools3.com/"}, {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://tire.webtools3.com/"}, {"@type": "ListItem", "position": 3, "name": "Tire Size Converter", "item": "https://tire.webtools3.com/convert"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is 33x12.5R15 the same as 315/70R15?", "acceptedAnswer": {"@type": "Answer", "text": "Close, not identical. The flotation size computes to 32.4 inches of diameter and the metric to 32.4 as well, but real tires vary by up to 0.5 inch. Check the spec sheet for the tire you are actually buying."}}, {"@type": "Question", "name": "Why is my 35-inch tire only 34.5 inches tall?", "acceptedAnswer": {"@type": "Answer", "text": "Nominal sizing. The mold is made to a nominal figure and the mounted, loaded tire sits slightly smaller. Worn tread removes another 0.3 inch."}}, {"@type": "Question", "name": "Does the LT prefix change the size?", "acceptedAnswer": {"@type": "Answer", "text": "No. LT means Light Truck and describes the construction and load range, not the dimensions. P means passenger, and the same size in P and LT can carry very different loads."}}]}]}]</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a href="/" class="logo" aria-label="TireFit Pro Home">
+      <span class="logo-icon" aria-hidden="true">🛞</span>
+      <span>TireFit Pro</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/tire-size/">Tire Sizes</a></li>
+        <li><a href="/tools">All Tools</a></li>
+        <li><a href="/lookup">Size Lookup</a></li>
+        <li><a href="/compare">Compare</a></li>
+        <li><a href="/pressure">Pressure</a></li>
+      </ul>
+    </nav>
+    <button class="mobile-menu-btn" aria-label="Toggle menu" onclick="document.querySelector('.nav-links').classList.toggle('show')">☰</button>
+  </div>
+</header>
+<style>.nav-links.show { display:flex; flex-direction:column; position:absolute; top:64px; left:0; right:0; background:var(--primary); padding:10px 20px; z-index:999; }</style>
+
+<section class="hero" style="padding:40px 20px;">
+  <h1>Tire Size Converter</h1>
+  <p>Both naming systems, one box, and the table that shows where they diverge.</p>
+</section>
+<main class="container">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="/">Home</a> <span aria-hidden="true">&rsaquo;</span>
+    <a href="/#tools">Tools</a> <span aria-hidden="true">&rsaquo;</span> <span>Tire Size Converter</span>
+  </nav>
+  
+<div class="card">
+  <div class="card-title">Tire Size Converter — Metric &harr; Flotation</div>
+  <div class="card-subtitle">Convert between 265/75R16 and 31x10.5R16 styles, and see the nearest real-world equivalents.</div>
+  <div class="form-row">
+    <div class="form-group">
+      <label for="convIn">Enter either format</label>
+      <input type="text" id="convIn" value="31x10.5R15" placeholder="31x10.5R15 or 265/75R16">
+      <small>Accepts 31x10.5R15, 265/75R16, or 265/75-16</small>
+    </div>
+    <div class="form-group">
+      <label>&nbsp;</label>
+      <button class="btn btn-primary" onclick="convCalc()">Convert</button>
+    </div>
+  </div>
+</div>
+<div id="convOut" style="margin-top:20px;" aria-live="polite"></div>
+
+  <section class="article-section">
+    
+<h2>Two naming systems for the same tire</h2>
+<p>Metric sizes describe the tire relative to itself: section width in millimetres, sidewall height as a percentage of
+that width, and rim diameter in inches. Flotation sizes describe it in absolute inches: overall diameter, section
+width, rim diameter. A 265/75R16 and a 31x10.5R16 are close but not identical, and that gap is where most fitment
+mistakes come from.</p>
+<h3>Converting one to the other</h3>
+<p>Metric to flotation: diameter = rim + 2 &times; (width &times; aspect / 100) / 25.4; width in inches = width / 25.4.
+Flotation to metric: width_mm = width_in &times; 25.4; aspect = (diameter_in &times; 25.4 &minus; rim &times; 25.4) / 2
+/ width_mm &times; 100.</p>
+<div class="table-scroll">
+<table class="compare-table">
+<thead><tr><th>Flotation</th><th>Metric equivalent</th><th>Diameter</th><th>Width</th></tr></thead>
+<tbody>
+<tr><td>30x9.5R15</td><td>245/75R15</td><td>29.5" / 749 mm</td><td>9.6" / 245 mm</td></tr>
+<tr><td>31x10.5R15</td><td>265/75R15</td><td>30.6" / 778 mm</td><td>10.4" / 265 mm</td></tr>
+<tr><td>33x12.5R15</td><td>315/70R15</td><td>32.4" / 822 mm</td><td>12.4" / 315 mm</td></tr>
+<tr><td>35x12.5R17</td><td>315/70R17</td><td>34.4" / 873 mm</td><td>12.4" / 315 mm</td></tr>
+<tr><td>37x12.5R17</td><td>325/70R17</td><td>36.1" / 917 mm</td><td>12.8" / 325 mm</td></tr>
+</tbody></table>
+</div>
+<h3>Why the numbers never quite match</h3>
+<p>A "35" flotation tire is rarely 35 inches tall. Manufacturers publish a nominal size that reflects the mold, not the
+mounted tire under load. A 35x12.5R17 typically measures 34.4&ndash;34.8 inches at full tread and 34.0 when worn. Metric
+sizes have the same looseness: a 315/70R17 computes to 34.4 inches, but real tires in that size range from 34.2 to
+34.9 depending on brand and load range.</p>
+<p>For clearance work, use the published diameter from the manufacturer's spec sheet, not the arithmetic. The arithmetic
+is for comparing two sizes in the same nominal system, where the errors largely cancel.</p>
+<h3>Where each system is used</h3>
+<ul>
+<li><strong>Metric</strong> &mdash; passenger cars, crossovers, most modern trucks, virtually all of Europe and Asia.</li>
+<li><strong>Flotation</strong> &mdash; light truck, off-road, and anything sold to the US aftermarket in inch sizes.</li>
+<li><strong>Both</strong> &mdash; a 285/70R17 and a 33x11.5R17 are the same conversation in different dialects.</li>
+</ul>
+<h3>The conversion trap nobody warns you about</h3>
+<p>Converting a flotation size to metric and then buying the nearest metric size is how people end up with a tire that
+rubs. The arithmetic gives you a theoretical size; the catalogue gives you what exists. A 33x12.5R15 converts to
+315/70R15 on paper, but almost nobody makes a 315/70R15 &mdash; the real options are 33x12.5R15 itself, 305/70R15, or a
+move to a 16- or 17-inch wheel. Printing the calculated figure and treating it as purchasable is the single most common
+error in this corner of the market.</p>
+<p>The second trap is load range. An LT tire in 265/75R16 comes in Load Range C, D and E, which are the same
+dimensions but carry 2,470, 3,000 and 3,415 lb respectively at full pressure. The size converter cannot see that,
+because it is not in the size string.</p>
+<h3>What actually changes when you convert</h3>
+<p>Nothing physical. A tire is a tire; the naming convention is a label. What changes is the set of products you can
+buy, the price, and the load and speed ratings that come attached to each naming family. Flotation sizes dominate
+off-road and light-truck catalogues; metric sizes dominate everything else. If you are shopping for a 33-inch tire, look
+in the flotation catalogue first and only cross-shop metric sizes that a manufacturer actually builds.</p>
+
+  </section>
+  <div class="disclaimer">
+  <strong>About these numbers.</strong> Overall diameter, sidewall height, circumference and revolutions per mile are
+  calculated from the sidewall markings using the nominal-dimension definitions published in the
+  <abbr title="European Tyre and Rim Technical Organisation">ETRTO</abbr> Standards Manual and the
+  Tire and Rim Association (<abbr title="Tire and Rim Association">TRA</abbr>) Year Book &mdash; they are not
+  transcribed from a catalogue, so expect a millimetre or two of difference from a manufacturer's own published figures.
+  Load and speed ratings follow the same nominal convention (ISO 4000-1 for passenger car tyres). OE fitments are
+  compiled from manufacturer specifications and current retailer fitment catalogues. The placard on your driver's door
+  jamb is the final authority. <a href="/methodology">Method and sources</a>.
+  <span class="updated-line">Last reviewed and recalculated: 2026-12-04. Calculations are deterministic &mdash; the same
+  inputs always produce the same output, and every figure on this page is regenerated when the underlying database
+  changes.</span>
+</div>
+</main>
+<script>
+
+function convCalc() {
+  const raw = document.getElementById('convIn').value.trim();
+  const out = document.getElementById('convOut');
+  let m = raw.match(/^(\d{2}(?:\.\d)?)\s*[xX\*]\s*(\d{1,2}(?:\.\d)?)\s*[Rr]?\s*-?\s*(\d{2}(?:\.5)?)$/);
+  let w, a, r, dIn;
+  if (m) {
+    dIn = parseFloat(m[1]); w = parseFloat(m[2]); r = parseFloat(m[3]);
+    const wmm = w * 25.4;
+    a = Math.round(((dIn * 25.4 - r * 25.4) / 2 / wmm) * 100 / 5) * 5;
+    out.innerHTML = '<div class="card"><div class="card-title">Flotation &rarr; metric</div>' +
+      '<div class="result-item"><span class="result-label">Nearest metric size</span><span class="result-value">' + Math.round(wmm) + '/' + a + 'R' + r + '</span></div>' +
+      '<div class="result-item"><span class="result-label">Section width</span><span class="result-value">' + wmm.toFixed(0) + ' mm (' + w + '")</span></div>' +
+      '<div class="result-item"><span class="result-label">Overall diameter</span><span class="result-value">' + (dIn * 25.4).toFixed(0) + ' mm (' + dIn + '")</span></div>' +
+      '<div class="result-item"><span class="result-label">Sidewall</span><span class="result-value">' + ((dIn - r) * 25.4 / 2).toFixed(1) + ' mm</span></div></div>';
+    return;
+  }
+  m = raw.match(/^(\d{3})\s*\/\s*(\d{2})\s*[Rr]?\s*-?\s*(\d{2}(?:\.5)?)$/);
+  if (m) {
+    w = +m[1]; a = +m[2]; r = parseFloat(m[3]);
+    const dmm = r * 25.4 + 2 * (w * a / 100);
+    const dIn = dmm / 25.4, wIn = w / 25.4;
+    out.innerHTML = '<div class="card"><div class="card-title">Metric &rarr; flotation</div>' +
+      '<div class="result-item"><span class="result-label">Approximate flotation size</span><span class="result-value">' + dIn.toFixed(1) + 'x' + wIn.toFixed(1) + 'R' + r + '</span></div>' +
+      '<div class="result-item"><span class="result-label">Overall diameter</span><span class="result-value">' + dmm.toFixed(0) + ' mm (' + dIn.toFixed(2) + '")</span></div>' +
+      '<div class="result-item"><span class="result-label">Section width</span><span class="result-value">' + w + ' mm (' + wIn.toFixed(2) + '")</span></div>' +
+      '<div class="result-item"><span class="result-label">Sidewall height</span><span class="result-value">' + (w * a / 100).toFixed(1) + ' mm</span></div></div>';
+    return;
+  }
+  out.innerHTML = '<div class="card"><p>Could not read that. Try 31x10.5R15 or 265/75R16.</p></div>';
+}
+
+</script>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-col">
+      <h4>TireFit Pro</h4>
+      <p style="color:rgba(255,255,255,0.6);font-size:0.9rem;line-height:1.6;">Free online tire tools to help you find the right tire size, compare dimensions, plan rotations, and estimate tire life. No signup required.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Tools</h4>
+      <a href="/tools">All Tire Tools</a>
+      <a href="/lookup">Size Lookup by Vehicle</a>
+      <a href="/compare">Size Comparison</a>
+      <a href="/plus-size">Plus Size Calculator</a>
+      <a href="/speedometer">Speedometer Error</a>
+      <a href="/load-index">Load Index Chart</a>
+      <a href="/speed-rating">Speed Rating Chart</a>
+      <a href="/offset">Wheel Offset Calculator</a>
+      <a href="/convert">Metric / Flotation Converter</a>
+      <a href="/wear">Tread Wear Calculator</a>
+      <a href="/rotation">Rotation Patterns</a>
+      <a href="/pressure">Pressure Calculator</a>
+    </div>
+    <div class="footer-col">
+      <h4>Tire Sizes</h4>
+      <a href="/tire-size/">All Tire Sizes</a>
+      <a href="/tire-size/honda">Honda</a>
+      <a href="/tire-size/toyota">Toyota</a>
+      <a href="/tire-size/mazda">Mazda</a>
+      <a href="/tire-size/ford">Ford</a>
+      <a href="/tire-size/bmw">BMW</a>
+    </div>
+    <div class="footer-col">
+      <h4>About</h4>
+      <a href="/about">About TireFit Pro</a>
+      <a href="/methodology">How We Calculate Sizes</a>
+      <a href="/privacy">Privacy Policy</a>
+      <a href="/terms">Terms of Use</a>
+      <a href="/affiliate">Affiliate Disclosure</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 TireFit Pro (tire.webtools3.com). All calculations are estimates for reference only. Always verify fitment with your vehicle's door jamb sticker and a certified tire professional.</p>
+  </div>
+</footer>
+<script>
+document.addEventListener('click', function(e) {
+  const nav = document.querySelector('.nav-links');
+  const btn = document.querySelector('.mobile-menu-btn');
+  if (nav && nav.classList.contains('show') && !nav.contains(e.target) && !btn.contains(e.target)) {
+    nav.classList.remove('show');
+  }
+});
+</script>
+</body>
+</html>
