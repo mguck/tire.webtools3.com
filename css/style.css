@@ -874,3 +874,9 @@ html {
 @media (max-width: 560px) {
   .form-row { grid-template-columns: 1fr !important; gap: 12px; }
 }
+
+@media (max-width: 640px) {
+  .hero { padding: 40px 20px; }
+  .hero h1 { font-size: 1.45rem; line-height: 1.25; }
+  .hero p { font-size: 0.92rem; line-height: 1.55; }
+}

@@ -200,21 +200,22 @@ function compareSizes(shouldScroll) {
   html += '<div class="table-scroll"><table class="compare-table mobile-stack">';
   html += '<thead><tr><th>Measurement</th><th>Size 1 (Stock)</th><th>Size 2 (New)</th><th>Difference</th></tr></thead><tbody>';
 
-  function row(label, v1, v2, unit, decimals) {
+  function row(label, v1, v2, unit, decimals, colorByLimit) {
     decimals = decimals || 2;
     const diff = (v2 - v1).toFixed(decimals);
     const pct = ((v2 - v1) / v1 * 100).toFixed(1);
-    const cls = diff > 0 ? 'diff-positive' : (diff < 0 ? 'diff-negative' : '');
+    let cls = '';
+    if (colorByLimit) cls = Math.abs(parseFloat(pct)) <= 3 ? 'diff-positive' : 'diff-negative';
     const u = unit === '"' ? '"' : (unit ? ' ' + unit : '');
     return `<tr><td>${label}</td><td>${v1.toFixed(decimals)}${u}</td><td>${v2.toFixed(decimals)}${u}</td><td class="${cls}">${diff > 0 ? '+' : ''}${diff}${u} (${pct}%)</td></tr>`;
   }
 
-  html += row('Overall Diameter', s1.diameter, s2.diameter, '"');
+  html += row('Overall Diameter', s1.diameter, s2.diameter, '"', 2, true);
   html += row('Section Width', s1.widthIn, s2.widthIn, '"');
   html += row('Sidewall Height', s1.sidewallIn, s2.sidewallIn, '"');
   html += row('Circumference', s1.circumference, s2.circumference, '"');
   html += row('Revs per Mile', s1.revsPerMile, s2.revsPerMile, '', 0);
-  html += `<tr><td>Speedometer @ 60mph</td><td>60.0 mph</td><td>${speedoAt60} mph</td><td class="${speedoDiff > 0 ? 'diff-positive' : 'diff-negative'}">${speedoDiff > 0 ? '+' : ''}${speedoDiff} mph</td></tr>`;
+  html += `<tr><td>Speedometer @ 60mph</td><td>60.0 mph</td><td>${speedoAt60} mph</td><td>${speedoDiff > 0 ? '+' : ''}${speedoDiff} mph</td></tr>`;
   html += '</tbody></table></div>';
 
   html += '</div>';
