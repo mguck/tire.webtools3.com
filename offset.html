@@ -93,8 +93,8 @@
   <section class="article-section">
     
 <h2>Offset explained without the diagram</h2>
-<p>Offset is the distance from the wheel's mounting face to its centreline, measured in millimetres. Positive offset
-means the mounting face is outboard of the centreline, so the wheel sits tucked in. Negative means the wheel sits
+<p>Offset is the distance from the wheel's mounting face to its centerline, measured in millimeters. Positive offset
+means the mounting face is outboard of the centerline, so the wheel sits tucked in. Negative means the wheel sits
 proud. Almost every modern passenger car runs between +35 and +50.</p>
 <p>Backspacing measures the same thing differently: from the inner lip to the mounting face, in inches. The two are
 related but not proportional, which is why changing width at constant offset still moves the tire on both sides.</p>
@@ -114,7 +114,7 @@ inner edge stays where it was and all the extra goes outboard. It looks right an
 side is the side with struts and control arms on it.</p>
 <h3>What offset changes besides appearance</h3>
 <ul>
-<li><strong>Scrub radius.</strong> Moving the wheel outboard increases the offset between the steering axis and the contact patch centre. Steering gets heavier and torque steer gets worse.</li>
+<li><strong>Scrub radius.</strong> Moving the wheel outboard increases the offset between the steering axis and the contact patch center. Steering gets heavier and torque steer gets worse.</li>
 <li><strong>Bearing load.</strong> The wheel bearing sees the load at a longer lever arm. A 25 mm shift is small; 50 mm is not.</li>
 <li><strong>Clearance under compression.</strong> A wheel that clears the fender at rest can contact it over a speed bump with two people in the back.</li>
 <li><strong>Handling balance.</strong> Widening the track at one end only changes the front/rear roll stiffness balance, which is why staggered setups need matching spring or bar changes.</li>
@@ -122,15 +122,15 @@ side is the side with struts and control arms on it.</p>
 <h3>How to measure before buying</h3>
 <p>Jack the car, remove a wheel, and fit the new one without a tire if you have it. Turn lock to lock and check the
 inner sidewall against the strut and the outer against the fender lip. If you do not have the wheel, hang a plumb line
-from the fender at the hub centre and measure to the current tire's outer face &mdash; that gap is your outboard
+from the fender at the hub center and measure to the current tire's outer face &mdash; that gap is your outboard
 budget.</p>
 <h3>Measuring the offset of a wheel you already own</h3>
 <p>Lay the wheel face down on a flat floor. Put a straight edge across the inner lip and measure down to the mounting
 face: that is backspacing. Measure the overall width, divide by two, and subtract the backspacing from the half-width.
-Convert to millimetres and you have the offset. If the mounting face is further out than the centreline, the number is
+Convert to millimeters and you have the offset. If the mounting face is further out than the centerline, the number is
 positive. This takes two minutes and settles every argument about what the previous owner actually fitted.</p>
 <p>One caveat: wheel width is measured between the bead seats, not across the outer lips, so a "9 inch" wheel measures
-about 10 inches across the outside. Measure the bead seat if you can see it, and expect a millimetre or two of
+about 10 inches across the outside. Measure the bead seat if you can see it, and expect a millimeter or two of
 imprecision from the straight-edge method.</p>
 <h3>When a shop will refuse the fitment</h3>
 <p>Most reputable shops will mount anything that clears and balances, but they will refuse a wheel whose load rating is
@@ -142,10 +142,10 @@ spoke &mdash; against the same load index arithmetic used for tires.</p>
   <div class="disclaimer">
   <strong>About these numbers.</strong> Overall diameter, sidewall height, circumference and revolutions per mile are
   calculated from the sidewall markings using the nominal-dimension definitions published in the
-  <abbr title="European Tyre and Rim Technical Organisation">ETRTO</abbr> Standards Manual and the
+  <abbr title="European Tire and Rim Technical Organisation">ETRTO</abbr> Standards Manual and the
   Tire and Rim Association (<abbr title="Tire and Rim Association">TRA</abbr>) Year Book &mdash; they are not
-  transcribed from a catalogue, so expect a millimetre or two of difference from a manufacturer's own published figures.
-  Load and speed ratings follow the same nominal convention (ISO 4000-1 for passenger car tyres). OE fitments are
+  transcribed from a catalogue, so expect a millimeter or two of difference from a manufacturer's own published figures.
+  Load and speed ratings follow the same nominal convention (ISO 4000-1 for passenger car tires). OE fitments are
   compiled from manufacturer specifications and current retailer fitment catalogues. The placard on your driver's door
   jamb is the final authority. <a href="/methodology">Method and sources</a>.
   <span class="updated-line">Last reviewed and recalculated: 2026-12-04. Calculations are deterministic &mdash; the same
@@ -161,7 +161,7 @@ function offCalc() {
   const w2 = parseFloat(document.getElementById('w2').value) * 25.4;
   const o2 = parseFloat(document.getElementById('o2').value);
   // Backspacing = distance from mounting face to the inboard lip.
-  // Positive offset puts the mounting face outboard of the centreline, so the
+  // Positive offset puts the mounting face outboard of the centerline, so the
   // inboard lip sits at half-width + offset and the outboard lip at half-width - offset.
   const bs1 = w1 / 2 + o1, bs2 = w2 / 2 + o2;
   // Positive = that edge moves toward the car / toward the kerb respectively.

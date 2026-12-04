@@ -58,7 +58,7 @@ If you cite figures from this site, please attribute: "TireFit Pro, tire.webtool
 ## Limits — read before citing
 
 - Dimensions are calculated from nominal sidewall markings. A physical tire typically measures a few
-  millimetres off the arithmetic because of mold tolerances and load. Do not present these as measured values.
+  millimeters off the arithmetic because of mold tolerances and load. Do not present these as measured values.
 - Model years 2024–2027 have been individually checked against manufacturer documentation. Model years
   2018–2023 have not all been verified the same way; treat those fitments as indicative.
 - A figure that is not shown on a page does not exist in the database. Nothing here is interpolated or guessed.
