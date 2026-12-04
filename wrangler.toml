@@ -1,0 +1,9 @@
+name = "tire-webtools3-com"
+compatibility_date = "2024-09-23"
+
+# 没有这一段时，请求不存在的路径会返回一个空的 404 body —— 用户看到白屏，
+# 爬虫看到一个没有任何链接的死胡同。404-page 让 Cloudflare 在找不到资源时
+# 返回根目录的 404.html（带导航和热门尺寸入口）。
+[assets]
+directory = "."
+not_found_handling = "404-page"
