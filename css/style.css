@@ -805,3 +805,18 @@ html {
   font-size: 0.82rem;
   color: var(--text-light);
 }
+
+/* Mobile table affordance: hint text + gentler min width */
+.table-hint { display: none; }
+@media (max-width: 640px) {
+  .table-hint {
+    display: block;
+    margin: 4px 0 8px;
+    font-size: 0.76rem;
+    color: #8a8f98;
+    letter-spacing: 0.02em;
+  }
+  .table-scroll .compare-table { min-width: 520px; }
+  .table-scroll .compare-table th,
+  .table-scroll .compare-table td { padding: 10px 10px; }
+}
