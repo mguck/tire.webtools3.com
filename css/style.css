@@ -1248,7 +1248,7 @@ a.btn, .hero a.btn { text-decoration: none; }
 /* ============================================================
    Plus-size progression + audit dot map
    ============================================================ */
-.plus-fig { margin: 34px 0 10px; max-width: 620px; padding: 0; }
+.plus-fig { margin: 34px 0 10px; max-width: 720px; padding: 0; }
 .plus-diagram { width: 100%; height: auto; display: block; }
 .plus-fig figcaption {
   margin-top: 14px;
