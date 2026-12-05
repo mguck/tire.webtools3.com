@@ -1244,3 +1244,68 @@ a.btn, .hero a.btn { text-decoration: none; }
 .article-section > ul,
 .article-section > ol { max-width: 720px; }
 .article-section > p { line-height: 1.72; }
+
+/* ============================================================
+   Plus-size progression + audit dot map
+   ============================================================ */
+.plus-fig { margin: 34px 0 10px; max-width: 620px; padding: 0; }
+.plus-diagram { width: 100%; height: auto; display: block; }
+.plus-fig figcaption {
+  margin-top: 14px;
+  font-size: .82rem;
+  line-height: 1.6;
+  color: #667085;
+}
+
+.audit-fig {
+  margin: 34px 0 10px;
+  padding: 0;
+  max-width: 720px;
+  display: grid;
+  grid-template-columns: minmax(0, 424px) minmax(0, 1fr);
+  gap: 30px;
+  align-items: center;
+}
+.audit-map { width: 100%; height: auto; display: block; }
+.audit-legend {
+  list-style: none;
+  margin: 0 0 14px;
+  padding: 0;
+  display: grid;
+  gap: 11px;
+}
+.audit-legend li {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  font-size: .85rem;
+  line-height: 1.45;
+  color: #475467;
+}
+.audit-legend b {
+  font-weight: 650;
+  color: #101828;
+  font-variant-numeric: tabular-nums;
+}
+.sw {
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  flex: 0 0 auto;
+  margin-top: 3px;
+}
+.sw-ok { background: #334155; }
+.sw-diff { background: #e94560; }
+.sw-none { background: #dbe0e6; }
+.audit-note {
+  margin: 0;
+  font-size: .76rem;
+  line-height: 1.55;
+  color: #98a2b3;
+}
+
+@media (max-width: 700px) {
+  .audit-fig { grid-template-columns: 1fr; gap: 20px; }
+  .audit-legend { gap: 9px; }
+  .audit-fig figcaption { order: 2; }
+}
