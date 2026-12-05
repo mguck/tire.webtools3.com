@@ -1124,3 +1124,8 @@ a.btn, .hero a.btn { text-decoration: none; }
 .tire-circle { border-width: 10px; }
 .tire-circle.secondary { border-color: #334155; }
 .tire-circle::before { border-color: #d7dce3; }
+
+.research-body { flex: 1 1 auto; }
+@media (max-width: 640px) {
+  .hero { padding: 40px 20px 30px; }
+}
