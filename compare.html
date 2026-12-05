@@ -65,7 +65,7 @@
   </nav>
 
   <div class="card">
-    <div class="card-title">⚖️ Compare Tire Sizes</div>
+    <div class="card-title">Compare tire sizes</div>
     <div class="card-subtitle">Enter two tire sizes to compare (e.g., 225/45R17 vs 235/40R18)</div>
     <div class="form-row">
       <div class="form-group">
@@ -168,7 +168,7 @@ function compareSizes(shouldScroll) {
   const resultDiv = document.getElementById('compareResult');
 
   if (!s1 || !s2) {
-    resultDiv.innerHTML = '<div class="card" style="border-left:4px solid var(--danger);"><h3>⚠️ Invalid Format</h3><p>Please enter tire sizes in the format: <strong>Width/AspectRatioRim</strong> (e.g., 225/45R17)</p></div>';
+    resultDiv.innerHTML = '<div class="card" style="border-left:4px solid var(--danger);"><h3>Invalid format</h3><p>Please enter tire sizes in the format: <strong>Width/AspectRatioRim</strong> (e.g., 225/45R17)</p></div>';
     resultDiv.style.display = 'block';
     return;
   }
@@ -178,7 +178,7 @@ function compareSizes(shouldScroll) {
   const speedoDiff = (speedoAt60 - 60).toFixed(1);
 
   let html = '<div class="card fade-in">';
-  html += '<div class="card-title">📊 Comparison Results</div>';
+  html += '<div class="card-title">Comparison results</div>';
 
   html += '<div class="tire-visual">';
   html += `<div class="tire-circle primary">${s1.raw}</div>`;

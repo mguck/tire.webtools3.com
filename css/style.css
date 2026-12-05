@@ -1073,3 +1073,5 @@ select:focus, input[type="text"]:focus, input[type="number"]:focus, input[type="
   .research-card { flex-direction: column; align-items: flex-start; gap: 14px; padding: 20px; }
   .research-cta { font-size: .86rem; }
 }
+
+.hero .quick-answer { max-width: 860px; }
