@@ -880,3 +880,196 @@ html {
   .hero h1 { font-size: 1.45rem; line-height: 1.25; }
   .hero p { font-size: 0.92rem; line-height: 1.55; }
 }
+
+/* ============================================================
+   2026-12 surface refresh — cooler neutrals, hairline borders,
+   flatter shadows. Overrides earlier block, same selectors.
+   ============================================================ */
+:root {
+  --line: #e4e7ec;
+  --ink: #101828;
+  --ink-2: #475467;
+  --muted: #667085;
+  --shadow: 0 1px 2px rgba(16,24,40,.04), 0 1px 3px rgba(16,24,40,.03);
+  --shadow-lg: 0 12px 32px rgba(16,24,40,.08);
+  --radius: 10px;
+  --radius-lg: 14px;
+}
+
+body { color: #1d2939; }
+
+.hero h1 { letter-spacing: -0.02em; }
+.hero p { max-width: 640px; margin: 0 auto; opacity: .86; }
+
+.card {
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+  border-radius: var(--radius-lg);
+  padding: 26px;
+}
+
+.article-section {
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+  border-radius: var(--radius-lg);
+  padding: 30px 32px;
+}
+
+.result-box {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent);
+  box-shadow: var(--shadow);
+  border-radius: 12px;
+  padding: 22px;
+}
+
+.card-title { color: var(--ink); letter-spacing: -0.01em; }
+.card-subtitle { color: var(--muted); }
+
+.form-group label {
+  display: block;
+  font-size: .82rem;
+  font-weight: 600;
+  color: var(--ink-2);
+  margin-bottom: 6px;
+}
+
+select, input[type="text"], input[type="number"], input[type="email"] {
+  border: 1.5px solid #dfe3ea;
+  border-radius: 9px;
+  background: #fbfcfe;
+  color: var(--ink);
+  font-family: inherit;
+  transition: border-color .15s, box-shadow .15s, background .15s;
+}
+
+select:focus, input[type="text"]:focus, input[type="number"]:focus, input[type="email"]:focus {
+  outline: none;
+  border-color: var(--accent);
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(233,69,96,.12);
+}
+
+.btn { border-radius: 9px; letter-spacing: .01em; }
+.btn-primary { background: var(--accent); }
+.btn-primary:hover { background: var(--accent-hover); }
+
+/* Tables: quieter headers, tabular figures */
+.compare-table th, .diff-table th {
+  font-size: .76rem;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  background: #f9fafb;
+  border-bottom: 1px solid var(--line);
+}
+.compare-table td, .diff-table td {
+  border-bottom: 1px solid #f1f3f6;
+  font-variant-numeric: tabular-nums;
+}
+.compare-table tbody tr:last-child td,
+.diff-table tbody tr:last-child td { border-bottom: 0; }
+
+/* Panel used on tool pages */
+.tool-panel {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  padding: 24px;
+}
+.panel-title {
+  margin: 0 0 4px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+.panel-sub {
+  margin: 0 0 20px;
+  font-size: .9rem;
+  color: var(--muted);
+}
+.tool-wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px 56px; }
+
+/* Inline quick answers on tool pages */
+.hero .quick-answer { margin-top: 22px; }
+
+/* Home: research / blog teaser */
+.research { margin-top: 52px; }
+.research-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+.research-head h2 {
+  margin: 0;
+  font-size: 1.32rem;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+}
+.research-head a {
+  font-size: .86rem;
+  font-weight: 600;
+  color: var(--accent);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.research-head a:hover { text-decoration: underline; }
+
+.research-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  padding: 24px 26px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  text-decoration: none;
+  color: inherit;
+  transition: border-color .16s ease, transform .16s ease, box-shadow .16s ease;
+}
+.research-card:hover {
+  border-color: #cfd4dc;
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-lg);
+}
+.research-body { min-width: 0; }
+.kicker {
+  display: block;
+  font-size: .71rem;
+  font-weight: 700;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.research-card h3 {
+  margin: 7px 0 8px;
+  font-size: 1.16rem;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+.research-card p {
+  margin: 0;
+  max-width: 62ch;
+  font-size: .92rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.research-cta {
+  flex: 0 0 auto;
+  font-size: .9rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+@media (max-width: 680px) {
+  .research-card { flex-direction: column; align-items: flex-start; gap: 14px; padding: 20px; }
+  .research-cta { font-size: .86rem; }
+}
