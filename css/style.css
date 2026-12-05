@@ -1183,3 +1183,9 @@ a.btn, .hero a.btn { text-decoration: none; }
 }
 .research-card:hover .research-cta { border-color: var(--accent); color: var(--accent); }
 .research-card p { max-width: 70ch; }
+
+.tool-card.tool-cta {
+  align-self: center;
+  min-height: 0;
+  padding: 26px;
+}
