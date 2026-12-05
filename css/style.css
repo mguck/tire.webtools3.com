@@ -1309,3 +1309,26 @@ a.btn, .hero a.btn { text-decoration: none; }
   .audit-legend { gap: 9px; }
   .audit-fig figcaption { order: 2; }
 }
+
+/* ============================================================
+   Generic article figure (blog posts generated weekly)
+   ============================================================ */
+.fig {
+  margin: 32px 0 12px;
+  padding: 0;
+  max-width: 720px;
+}
+.fig svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  overflow: visible;
+}
+.fig figcaption {
+  margin-top: 12px;
+  font-size: .82rem;
+  line-height: 1.6;
+  color: #667085;
+  max-width: 660px;
+}
+.fig figcaption strong { color: #344054; font-weight: 600; }
