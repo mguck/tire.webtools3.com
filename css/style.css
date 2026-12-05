@@ -1129,3 +1129,18 @@ a.btn, .hero a.btn { text-decoration: none; }
 @media (max-width: 640px) {
   .hero { padding: 40px 20px 30px; }
 }
+
+/* Typography refinements */
+.hero h1 { font-weight: 700; }
+.article-section a,
+.quick-answer a,
+.disclaimer a,
+.methodology a {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(233,69,96,.3);
+  transition: border-color .15s;
+}
+.article-section a:hover,
+.quick-answer a:hover,
+.disclaimer a:hover { border-bottom-color: var(--accent); }
