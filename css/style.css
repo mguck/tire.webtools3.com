@@ -1144,3 +1144,42 @@ a.btn, .hero a.btn { text-decoration: none; }
 .article-section a:hover,
 .quick-answer a:hover,
 .disclaimer a:hover { border-bottom-color: var(--accent); }
+
+/* Grid-closing CTA card */
+.tool-card.tool-cta {
+  grid-column: span 2;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: 1px dashed #d0d5dd;
+  box-shadow: none;
+  background: transparent;
+  color: var(--accent);
+  font-weight: 600;
+  font-size: .95rem;
+}
+.tool-card.tool-cta:hover {
+  border-color: var(--accent);
+  background: #fff;
+  transform: none;
+  box-shadow: none;
+}
+@media (max-width: 900px) {
+  .tool-card.tool-cta { grid-column: span 1; }
+}
+
+/* Research card action reads as a button */
+.research-cta {
+  padding: 10px 16px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  font-size: .86rem;
+  font-weight: 600;
+  color: var(--ink);
+  background: #fff;
+  white-space: nowrap;
+  transition: border-color .15s, color .15s;
+}
+.research-card:hover .research-cta { border-color: var(--accent); color: var(--accent); }
+.research-card p { max-width: 70ch; }
