@@ -187,11 +187,11 @@ function compareSizes(shouldScroll) {
   html += '</div>';
 
   if (Math.abs(parseFloat(diffPct)) > 3) {
-    html += `<div style="background:#fff3cd;border:1px solid #ffe082;border-radius:8px;padding:16px;margin-bottom:20px;color:#856404;">`;
+    html += `<div style="background:#fffaeb;border:1px solid #fedf89;border-radius:10px;padding:16px;margin-bottom:20px;color:#b54708;">`;
     html += `<strong><svg viewBox="0 0 16 16" width="13" height="13" style="vertical-align:-2px;margin-right:3px" fill="none" stroke="#856404" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2.5L14.5 13.5H1.5z"/><path d="M8 6.5v3M8 11.4v.2"/></svg>Caution:</strong> The diameter difference is ${diffPct}%, which exceeds the recommended ±3% limit. This may cause speedometer errors, rubbing, or drivetrain issues.`;
     html += `</div>`;
   } else {
-    html += `<div style="background:#d4edda;border:1px solid #c3e6cb;border-radius:8px;padding:16px;margin-bottom:20px;color:#155724;">`;
+    html += `<div style="background:#ecfdf3;border:1px solid #a6f4c5;border-radius:10px;padding:16px;margin-bottom:20px;color:#027a48;">`;
     html += `<strong><svg viewBox="0 0 16 16" width="13" height="13" style="vertical-align:-2px;margin-right:3px" fill="none" stroke="#155724" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 8.5l3.4 3.4L13.5 3.6"/></svg>Safe range:</strong> The diameter difference is ${diffPct}%, within the recommended ±3% limit.`;
     html += `</div>`;
   }

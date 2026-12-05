@@ -1119,3 +1119,8 @@ a.btn, .hero a.btn { text-decoration: none; }
   .tool-icon svg { width: 22px; height: 22px; }
   .tool-tag { margin-top: 12px; }
 }
+
+/* Comparison rings: brand accent + slate, less saturated */
+.tire-circle { border-width: 10px; }
+.tire-circle.secondary { border-color: #334155; }
+.tire-circle::before { border-color: #d7dce3; }
