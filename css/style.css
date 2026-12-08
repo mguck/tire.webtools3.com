@@ -1332,3 +1332,18 @@ a.btn, .hero a.btn { text-decoration: none; }
   max-width: 660px;
 }
 .fig figcaption strong { color: #344054; font-weight: 600; }
+
+/* The .article-section rule at ~line 911 comes after the 768px/480px
+   breakpoints, so it was silently restoring 32px padding on phones and
+   squeezing the column to 269px. Re-assert the mobile value last. */
+@media (max-width: 640px) {
+  .article-section { padding: 18px 16px; }
+  .fig { margin-left: 0; margin-right: 0; }
+  .fig figcaption { font-size: .8rem; }
+  /* A 620-unit figure squeezed into 300px renders its labels at 6px.
+     Keep a floor and let the figure scroll inside itself instead. */
+  .fig { overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: thin; }
+  .fig::-webkit-scrollbar { height: 3px; }
+  .fig::-webkit-scrollbar-thumb { background: #cbd3dd; border-radius: 2px; }
+  .fig svg { min-width: 460px; overflow: hidden; }
+}
