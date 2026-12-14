@@ -4603,15 +4603,9 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://tire.webtools3.com/tire-size/225-50r19</loc>
-    <lastmod>2026-12-05</lastmod>
+    <loc>https://tire.webtools3.com/blog/the-3-percent-rule</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://tire.webtools3.com/tire-size/245-65r17</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
 </urlset>
