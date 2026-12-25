@@ -1418,3 +1418,22 @@ a.btn, .hero a.btn { text-decoration: none; }
   .buy-links { flex-direction: column; }
   .buy-btn { justify-content: center; }
 }
+
+/* Reserved ad slot — hidden until monetization is activated */
+.ad-slot {
+  display: none;
+  margin: 32px 0;
+  padding: 14px 0;
+  text-align: center;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.ad-slot.is-active { display: block; }
+.ad-slot-label {
+  display: block;
+  font-size: .7rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
